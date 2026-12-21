@@ -1,6 +1,6 @@
 {
-  "version": "3.10.2",
-  "code": 43,
-  "notes": "修复：① 排队超时误把健康 LX 源冷却 5 分钟（现在只记「没排上队」，不冷却不报解析失败）；② 换源 A↔B 乒乓死循环（同一首歌 60 秒内最多换 3 次，exclude 累加已试过的源）；③ LX 坏直链在缓存里留 10 分钟（上游 4xx/返回 HTML 时返回 502 并清对应缓存，LX token 再次换源会重新解析）。优化：音源页中文平台名+顺位「第 N 顺位」可置顶/上移/下移；LX 日志落盘 lx_log.txt 重启还在；导入按钮「导入中…」防连点；冷却期提示带「约 N 分钟」。",
-  "url": "https://aka.doubaocdn.com/s/zvfI5wns0K"
+  "version": "3.10.3",
+  "code": 44,
+  "notes": "修复（3.10.2 复审 4 条）：① 上游 416 Range 越界不再被吞成 502，原样透传 416 + Content-Range 且不清 LX 缓存；② 非音频判定不再只看 Content-Type，增加首块字节（ID3/fLaC/OggS/RIFF/webm/MPEG 帧同步）判断，CDN 把音频标成 text/plain 也能放行；③ 换源链不再用歌名做 key，手动点歌（含重播同一首）即清零，自动换源不重置；④ /api/lxsrc/import 导入失败也写进 LX 日志（最近日志里能查到原因）。",
+  "url": "https://aka.doubaocdn.com/s/pKkjYILkgj"
 }
