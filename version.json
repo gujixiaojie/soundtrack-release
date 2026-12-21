@@ -1,6 +1,6 @@
 {
-  "version": "3.10.9",
-  "code": 50,
-  "notes": "修复：导入了 LX 源但引擎不可用（libqjs 加载失败等）时，换源不再静默跳过，明确提示「LX 引擎不可用，去音源页看自检结果」，诊断页同步记录「LX 引擎不可用」；前端 toast 放行「不可用」文案。",
-  "url": "https://aka.doubaocdn.com/s/Wbse2RzZsl"
+  "version": "3.10.10",
+  "code": 51,
+  "notes": "修复：换源失败时 toast 说「跳过这首」但实际停在原曲不动 —— 现在队列有下一首就真的跳到下一首，最后一首则如实提示「这首放不出来」；LX 源 resolve 的超时/网络等其它失败原因直接透传到 toast（LX 源失败：…）；合并 app.js 重复的 loadedmetadata 监听；README 目录当前版本号同步。",
+  "url": "https://aka.doubaocdn.com/s/5whUfQKCku"
 }
