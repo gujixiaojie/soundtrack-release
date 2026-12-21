@@ -1,6 +1,6 @@
 {
-  "version": "3.10.12",
-  "code": 53,
-  "notes": "修复：自动换源/自动跳曲时不再用「无法播放该曲目」盖掉「换源失败，已跳过这首」等提示；LX 源失败摘要把 token=/sign=/key= 等值打码后再透传；连续 5 首失败停住后按播放键（或媒体键）可重新走一轮换源，提示补「按下一首继续」。",
-  "url": "https://aka.doubaocdn.com/s/uJBTnmkRV3"
+  "version": "3.10.13",
+  "code": 54,
+  "notes": "修复：当前曲不在播放队列里时按下一首/上一首不再乱跳（统一无动作）；LX 失败摘要脱敏补上 sig=/ticket=/session=/access_token= 等常见签名参数；换源链已用满 3 次后按播放键会真正重新发起换源（之前被 n>=3 直接拦下，0 次请求）。",
+  "url": "https://aka.doubaocdn.com/s/81A6lBTCpl"
 }
