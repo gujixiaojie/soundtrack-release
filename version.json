@@ -1,6 +1,6 @@
 {
-  "version": "3.10.3",
-  "code": 44,
-  "notes": "修复（3.10.2 复审 4 条）：① 上游 416 Range 越界不再被吞成 502，原样透传 416 + Content-Range 且不清 LX 缓存；② 非音频判定不再只看 Content-Type，增加首块字节（ID3/fLaC/OggS/RIFF/webm/MPEG 帧同步）判断，CDN 把音频标成 text/plain 也能放行；③ 换源链不再用歌名做 key，手动点歌（含重播同一首）即清零，自动换源不重置；④ /api/lxsrc/import 导入失败也写进 LX 日志（最近日志里能查到原因）。",
-  "url": "https://aka.doubaocdn.com/s/pKkjYILkgj"
+  "version": "3.10.4",
+  "code": 45,
+  "notes": "修复（3.10.3 复审 4 条）：① 预热缓存路径补音频判定 —— 200 text/html 不再被当首段缓存，旧 HTML 缓存命中即作废，续拉遇 403/HTML 直接截断并清 LX 缓存；② _STREAM_WARM 加 TTL（默认 30 分钟，过期丢弃）；③ 发现页 entry 补 sid 与 source_key 字段（换源链排除/换源后 sid 保留真正生效）；④ 音频魔数表补 m4a/mp4(ftyp) 与 ASF/WMA。",
+  "url": "https://aka.doubaocdn.com/s/wVrgBW5az0"
 }
