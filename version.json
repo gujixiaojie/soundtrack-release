@@ -1,6 +1,6 @@
 {
-  "version": "3.10.7",
-  "code": 48,
-  "notes": "修复：同名 LX 源重新导入（覆盖更新）时保留用户之前设的启用/禁用状态，不再被悄悄重置为启用；老索引缺 enabled 字段时回落为启用。",
-  "url": "https://aka.doubaocdn.com/s/F4fusXd6ul"
+  "version": "3.10.8",
+  "code": 49,
+  "notes": "修复：LX 源全部被禁用时，换源失败给出明确提示「LX 音源全部处于禁用状态，去音源页启用」而不是笼统的「没找到可替代的音源」，前端 toast 同步透传（冷却/禁用文案直接显示，其余仍用通用文案）。",
+  "url": "https://aka.doubaocdn.com/s/AXygnPaSEr"
 }
