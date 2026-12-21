@@ -1,6 +1,6 @@
 {
-  "version": "3.10.6",
-  "code": 47,
-  "notes": "修复（3.10.5 复审 2 条观察项）：① 预热缓存插入时主动清掉已过期的条目（不再等被访问/LRU 挤掉）；② audio error 监听忽略 MEDIA_ERR_ABORTED（code 1），切歌/取消加载不再误算一次换源额度。",
-  "url": "https://aka.doubaocdn.com/s/2tnzGElzN5"
+  "version": "3.10.7",
+  "code": 48,
+  "notes": "修复：同名 LX 源重新导入（覆盖更新）时保留用户之前设的启用/禁用状态，不再被悄悄重置为启用；老索引缺 enabled 字段时回落为启用。",
+  "url": "https://aka.doubaocdn.com/s/F4fusXd6ul"
 }
