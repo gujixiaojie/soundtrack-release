@@ -1,6 +1,6 @@
 {
-  "version": "3.10.10",
-  "code": 51,
-  "notes": "修复：换源失败时 toast 说「跳过这首」但实际停在原曲不动 —— 现在队列有下一首就真的跳到下一首，最后一首则如实提示「这首放不出来」；LX 源 resolve 的超时/网络等其它失败原因直接透传到 toast（LX 源失败：…）；合并 app.js 重复的 loadedmetadata 监听；README 目录当前版本号同步。",
-  "url": "https://aka.doubaocdn.com/s/5whUfQKCku"
+  "version": "3.10.11",
+  "code": 52,
+  "notes": "修复：整张列表都放不出来时不再一口气跳过 30 首——连续自动跳过 5 首后停下并提示「连续多首放不出来，已暂停自动跳过」（播放成功后计数归零）；同一首失败后手动再点会重新允许换源一轮（不再静默卡住）；用户导入过 LX 源但全部禁用且引擎不可用时仍提示「LX 引擎不可用」。",
+  "url": "https://aka.doubaocdn.com/s/CVAVHrCYYV"
 }
