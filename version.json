@@ -1,6 +1,6 @@
 {
-  "version": "3.9.1",
-  "code": 40,
-  "notes": "修复：下载残留 .part 清理、暂停按钮卡死、SSE 心跳死代码；新增：自建歌单、睡眠到点三模式（立刻停/放完这首/放完列表）、桌面小部件进度条、App 内版本号与检查更新",
-  "url": "https://aka.doubaocdn.com/s/X77WDSMDCW"
+  "version": "3.10.0",
+  "code": 41,
+  "notes": "新增：兼容 LX Music 自定义音源（内置 QuickJS 引擎，可自行导入 .js 源脚本；我的→音源 里粘贴脚本或贴地址导入、启停、测试、删除）。LX 源不提供搜索，只在内置 53 源都解析不出直链时兜底换链。修复：LX 直链缺 UA 被网易 -460 拦截导致点了没声音；搜索页热词接口 NameError（_fetch_hot_words 丢失）导致热词永远空白。",
+  "url": "https://aka.doubaocdn.com/s/dMrNOls78c"
 }
