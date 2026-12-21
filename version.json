@@ -1,6 +1,6 @@
 {
-  "version": "3.10.5",
-  "code": 46,
-  "notes": "修复（3.10.4 复审 2 条 P3）：① 预热缓存 _stream_warm_put 覆盖已有 token 时不再挤掉别的条目（满槽覆盖后总数少 1）；② 续拉遇不支持 Range 的上游（回 200 整文件）时丢掉与预热段重复的前 64KB，不再整首从头再接一遍（修前 200,012 字节文件被拼成 265,548）。",
-  "url": "https://aka.doubaocdn.com/s/XYdX2rO2QG"
+  "version": "3.10.6",
+  "code": 47,
+  "notes": "修复（3.10.5 复审 2 条观察项）：① 预热缓存插入时主动清掉已过期的条目（不再等被访问/LRU 挤掉）；② audio error 监听忽略 MEDIA_ERR_ABORTED（code 1），切歌/取消加载不再误算一次换源额度。",
+  "url": "https://aka.doubaocdn.com/s/2tnzGElzN5"
 }
