@@ -1,6 +1,6 @@
 {
-  "version": "3.10.4",
-  "code": 45,
-  "notes": "修复（3.10.3 复审 4 条）：① 预热缓存路径补音频判定 —— 200 text/html 不再被当首段缓存，旧 HTML 缓存命中即作废，续拉遇 403/HTML 直接截断并清 LX 缓存；② _STREAM_WARM 加 TTL（默认 30 分钟，过期丢弃）；③ 发现页 entry 补 sid 与 source_key 字段（换源链排除/换源后 sid 保留真正生效）；④ 音频魔数表补 m4a/mp4(ftyp) 与 ASF/WMA。",
-  "url": "https://aka.doubaocdn.com/s/wVrgBW5az0"
+  "version": "3.10.5",
+  "code": 46,
+  "notes": "修复（3.10.4 复审 2 条 P3）：① 预热缓存 _stream_warm_put 覆盖已有 token 时不再挤掉别的条目（满槽覆盖后总数少 1）；② 续拉遇不支持 Range 的上游（回 200 整文件）时丢掉与预热段重复的前 64KB，不再整首从头再接一遍（修前 200,012 字节文件被拼成 265,548）。",
+  "url": "https://aka.doubaocdn.com/s/XYdX2rO2QG"
 }
