@@ -1,6 +1,6 @@
 {
-  "version": "3.10.13",
-  "code": 54,
-  "notes": "修复：当前曲不在播放队列里时按下一首/上一首不再乱跳（统一无动作）；LX 失败摘要脱敏补上 sig=/ticket=/session=/access_token= 等常见签名参数；换源链已用满 3 次后按播放键会真正重新发起换源（之前被 n>=3 直接拦下，0 次请求）。",
-  "url": "https://aka.doubaocdn.com/s/81A6lBTCpl"
+  "version": "3.10.14",
+  "code": 55,
+  "notes": "新增：诊断页顶部「复制诊断信息」按钮，一键把版本+时间+诊断日志拼成纯文本复制到剪贴板（空日志也可复制）。修复：导入 LX 音源失败的错误提示与最近日志同步做脱敏（token=/pass=/sig= 等打码）。",
+  "url": "https://aka.doubaocdn.com/s/4wrVJkSndX"
 }
