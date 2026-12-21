@@ -1,6 +1,6 @@
 {
-  "version": "3.10.0",
-  "code": 41,
-  "notes": "新增：兼容 LX Music 自定义音源（内置 QuickJS 引擎，可自行导入 .js 源脚本；我的→音源 里粘贴脚本或贴地址导入、启停、测试、删除）。LX 源不提供搜索，只在内置 53 源都解析不出直链时兜底换链。修复：LX 直链缺 UA 被网易 -460 拦截导致点了没声音；搜索页热词接口 NameError（_fetch_hot_words 丢失）导致热词永远空白。",
-  "url": "https://aka.doubaocdn.com/s/dMrNOls78c"
+  "version": "3.10.1",
+  "code": 42,
+  "notes": "修复 3.10.0 的 3 个 P0：① /api/app/retry 的 LX 兜底因 _diag 缺参从未成功（必 404）；② 兜底传错 headers 导致直链仍被网易 -460 拦截、播的是 HTML；③ libqjs 全局回调并发时段错误闪退（加全局锁+排队超时）。优化：LX 解析 8 秒总预算（不应答源不再卡 22s）、直链 10 分钟缓存、源级失败冷却 5 分钟、AES key 校验/RSA 明确报错、HTTP 响应体 8MB 上限、shim 定时器按真实时间跑、换源跟随音质档位、音源页导入弹层支持服务端地址/口令并显示最近日志。",
+  "url": "https://aka.doubaocdn.com/s/pKTKGgKOcg"
 }
