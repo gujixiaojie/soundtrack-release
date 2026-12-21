@@ -2,5 +2,5 @@
   "version": "3.9.1",
   "code": 40,
   "notes": "修复：下载残留 .part 清理、暂停按钮卡死、SSE 心跳死代码；新增：自建歌单、睡眠到点三模式（立刻停/放完这首/放完列表）、桌面小部件进度条、App 内版本号与检查更新",
-  "url": "https://github.com/gujixiaojie/soundtrack-release"
+  "url": "https://aka.doubaocdn.com/s/X77WDSMDCW"
 }
