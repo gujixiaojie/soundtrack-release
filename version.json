@@ -1,6 +1,6 @@
 {
-  "version": "3.10.45",
-  "code": 86,
-  "notes": "存储面板空态优化：0 首下载时不再显示空的清理/清空按钮，改为一行说明；没有 30 天以上文件时只给提示；doClean 删除 0 首时提示「没有可清理的文件」；仅有未下完 .part 时清空标签带「+ 未下完 N 个」。",
-  "url": "https://aka.doubaocdn.com/s/B3ngvZRrbP"
+  "version": "3.10.46",
+  "code": 87,
+  "notes": "下载管理单删一首后立刻刷新「存储 XX MB」：deleteDownload 成功分支清掉 60 秒缓存并强制 loadStorage(true)，不再等缓存过期。",
+  "url": "https://aka.doubaocdn.com/s/QYUP23D4xe"
 }
