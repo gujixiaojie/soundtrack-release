@@ -1,6 +1,6 @@
 {
-  "version": "3.10.42",
-  "code": 83,
-  "notes": "修「检查更新 → 去下载」在 APK 里点了没反应：新增原生桥 SoundtrackNative.openExternal 用系统浏览器打开；无原生桥时复制链接并提示。检查更新改为按 versionCode 比较。",
-  "url": "https://aka.doubaocdn.com/s/YfQ12tUxuH"
+  "version": "3.10.43",
+  "code": 84,
+  "notes": "检查更新加 jsDelivr 镜像回退：先请求 cdn.jsdelivr.net（5s 超时），失败/无 version 自动换回 raw.githubusercontent.com（6s 超时）。",
+  "url": "https://aka.doubaocdn.com/s/R3kU30MqSV"
 }
