@@ -1,6 +1,6 @@
 {
-  "version": "3.10.40",
-  "code": 81,
-  "notes": "歌词面板补空态提示「播放歌曲后，这里显示同步歌词」；非当前歌词行单独给 #8a84a3（面板底色上 4.90 过 AA），和当前行拉开层次。",
-  "url": "https://aka.doubaocdn.com/s/xH7NZCNmLu"
+  "version": "3.10.41",
+  "code": 82,
+  "notes": "经典下载抽屉补空态提示「还没有下载的歌曲。在歌单/榜单里点 ↓ 即可下载。」（addDlItem 原本就预留着移除 .dl-empty 的逻辑，空态节点漏放了）。",
+  "url": "https://aka.doubaocdn.com/s/ROVzFU1uyX"
 }
