@@ -1,6 +1,6 @@
 {
-  "version": "3.10.39",
-  "code": 80,
-  "notes": "暗底小字对比度抬到 WCAG AA：--muted #8a82a3→#9a93b5（4.41→5.48）、--muted-2 #5f5879→#938cae（2.40→5.02）、「点开看明细」rgba .34→.55（3.1→约6.2）。",
-  "url": "https://aka.doubaocdn.com/s/MmeMUncj04"
+  "version": "3.10.40",
+  "code": 81,
+  "notes": "歌词面板补空态提示「播放歌曲后，这里显示同步歌词」；非当前歌词行单独给 #8a84a3（面板底色上 4.90 过 AA），和当前行拉开层次。",
+  "url": "https://aka.doubaocdn.com/s/xH7NZCNmLu"
 }
