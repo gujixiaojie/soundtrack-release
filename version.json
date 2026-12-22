@@ -1,6 +1,6 @@
 {
-  "version": "3.10.21",
-  "code": 62,
-  "notes": "修复：点歌播放被自动播放策略拦截（NotAllowedError）时与 safePlay 同口径提示「请点一下播放键开始播放」，不再误报「无法播放该曲目」；两处 audioCtx.resume() 补 catch，不再产生未捕获的 Promise 拒绝。",
-  "url": "https://aka.doubaocdn.com/s/XHvPlIxbRE"
+  "version": "3.10.22",
+  "code": 63,
+  "notes": "修复：音频图谱（可视化/自动增益）创建失败时降级为纯 audio 元素播放，不再抛异常导致点歌无反应；媒体键被自动播放策略拦截时提示「请先在屏幕上点一下播放」，与屏幕播放按钮的提示区分。",
+  "url": "https://aka.doubaocdn.com/s/1VB6oWceuk"
 }
