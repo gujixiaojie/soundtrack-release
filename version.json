@@ -1,6 +1,6 @@
 {
-  "version": "3.10.37",
-  "code": 78,
-  "notes": "音源抽屉「自检全部源」补到 36px 高；睡眠定时按钮补 title 说明，设置后 toast 加「（长按可切到点后行为）」。",
-  "url": "https://aka.doubaocdn.com/s/iziTxjymbh"
+  "version": "3.10.38",
+  "code": 79,
+  "notes": "全站 13 处小于 11px 的小字统一抬到 11px（卡片角标/歌单计数/播放量/来源标签/时长等），角标改不换行；搜索框加 aria-label 与 enterkeyhint=search。",
+  "url": "https://aka.doubaocdn.com/s/a80s3mAEVV"
 }
