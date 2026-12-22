@@ -1,6 +1,6 @@
 {
-  "version": "3.10.18",
-  "code": 59,
-  "notes": "修复：首次播放失败不再弹出「无法播放该曲目」盖掉换源提示；换源链耗尽时收尾提示带上原因（最近一次失败原因或已试源数，如「多个音源都放不出来（已试 2 个源），这首放不出来」）。",
-  "url": "https://aka.doubaocdn.com/s/7LhSWlhbMY"
+  "version": "3.10.19",
+  "code": 60,
+  "notes": "修复：媒体键/播放按钮触发 audio.play() 失败时不再产生未捕获的 Promise 拒绝，统一由 safePlay 兜底（有 error 就换源，否则提示「无法播放该曲目」）；换源链耗尽回退文案改为按请求次数计数的「已换源 N 次」。",
+  "url": "https://aka.doubaocdn.com/s/j3JcUBJwUS"
 }
