@@ -1,6 +1,6 @@
 {
-  "version": "3.10.47",
-  "code": 88,
-  "notes": "LX 音源删除失败不再误报「已删除」：删除确认后解析接口返回，按 ok 判断，失败时 toast「删除失败：<原因>」。",
-  "url": "https://aka.doubaocdn.com/s/P8wU8gl1zi"
+  "version": "3.10.48",
+  "code": 89,
+  "notes": "LX 音源长按菜单按顺位裁剪：第 1 位不再显示置顶/上移、最后一位不再显示下移；「测试这个源」加锁，测试中再点提示「正在测试，请稍候」不重复发请求。",
+  "url": "https://aka.doubaocdn.com/s/2U5pT1gPTM"
 }
