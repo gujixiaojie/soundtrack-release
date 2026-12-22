@@ -1,6 +1,6 @@
 {
-  "version": "3.10.36",
-  "code": 77,
-  "notes": "音源选择抽屉：「完成」→40px，音源 chip 31→36px，行内 全选/清空 与底部 全选/仅推荐/清空 →36px；触屏拖动进度条时旋钮可见（新增 .seek-track.dragging 规则 + touchcancel 回收）。",
-  "url": "https://aka.doubaocdn.com/s/VKUAixljaH"
+  "version": "3.10.37",
+  "code": 78,
+  "notes": "音源抽屉「自检全部源」补到 36px 高；睡眠定时按钮补 title 说明，设置后 toast 加「（长按可切到点后行为）」。",
+  "url": "https://aka.doubaocdn.com/s/iziTxjymbh"
 }
