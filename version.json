@@ -1,6 +1,6 @@
 {
-  "version": "3.10.35",
-  "code": 76,
-  "notes": "LX 音源页「已启用/已停用」开关 25→36px；下载/导出弹层「关闭」34→40px；底部弹层右上角 ✕ 加透明外扩命中区（约 41×45，外观不变）；进度条加 29px 高透明拖动热区（实测轨外±10px 触摸可拖动）。",
-  "url": "https://aka.doubaocdn.com/s/NocF9rPIq7"
+  "version": "3.10.36",
+  "code": 77,
+  "notes": "音源选择抽屉：「完成」→40px，音源 chip 31→36px，行内 全选/清空 与底部 全选/仅推荐/清空 →36px；触屏拖动进度条时旋钮可见（新增 .seek-track.dragging 规则 + touchcancel 回收）。",
+  "url": "https://aka.doubaocdn.com/s/VKUAixljaH"
 }
