@@ -1,6 +1,6 @@
 {
-  "version": "3.10.38",
-  "code": 79,
-  "notes": "全站 13 处小于 11px 的小字统一抬到 11px（卡片角标/歌单计数/播放量/来源标签/时长等），角标改不换行；搜索框加 aria-label 与 enterkeyhint=search。",
-  "url": "https://aka.doubaocdn.com/s/a80s3mAEVV"
+  "version": "3.10.39",
+  "code": 80,
+  "notes": "暗底小字对比度抬到 WCAG AA：--muted #8a82a3→#9a93b5（4.41→5.48）、--muted-2 #5f5879→#938cae（2.40→5.02）、「点开看明细」rgba .34→.55（3.1→约6.2）。",
+  "url": "https://aka.doubaocdn.com/s/MmeMUncj04"
 }
