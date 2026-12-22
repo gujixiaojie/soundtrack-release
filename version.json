@@ -1,6 +1,6 @@
 {
-  "version": "3.10.46",
-  "code": 87,
-  "notes": "下载管理单删一首后立刻刷新「存储 XX MB」：deleteDownload 成功分支清掉 60 秒缓存并强制 loadStorage(true)，不再等缓存过期。",
-  "url": "https://aka.doubaocdn.com/s/QYUP23D4xe"
+  "version": "3.10.47",
+  "code": 88,
+  "notes": "LX 音源删除失败不再误报「已删除」：删除确认后解析接口返回，按 ok 判断，失败时 toast「删除失败：<原因>」。",
+  "url": "https://aka.doubaocdn.com/s/P8wU8gl1zi"
 }
