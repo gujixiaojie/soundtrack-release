@@ -1,6 +1,6 @@
 {
-  "version": "3.10.23",
-  "code": 64,
-  "notes": "修复：音频图谱创建改为最后才把 audio 元素改道进 AudioContext（前面步骤失败不再出现「在播但没声音」），已改道后出错则兜底直连 destination；降级时频谱画布显示「可视化不可用（纯音频模式）」。",
-  "url": "https://aka.doubaocdn.com/s/sYxNvnrll6"
+  "version": "3.10.24",
+  "code": 65,
+  "notes": "新增：音频图谱降级时把原因上报到诊断页（POST /api/diag/client，token/key 脱敏、截断），降级提示文字改读主题 CSS 变量（--muted/--font-b）在暗色/亮色下都清晰。",
+  "url": "https://aka.doubaocdn.com/s/U1n7Vr5Z1l"
 }
