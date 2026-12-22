@@ -1,6 +1,6 @@
 {
-  "version": "3.10.22",
-  "code": 63,
-  "notes": "修复：音频图谱（可视化/自动增益）创建失败时降级为纯 audio 元素播放，不再抛异常导致点歌无反应；媒体键被自动播放策略拦截时提示「请先在屏幕上点一下播放」，与屏幕播放按钮的提示区分。",
-  "url": "https://aka.doubaocdn.com/s/1VB6oWceuk"
+  "version": "3.10.23",
+  "code": 64,
+  "notes": "修复：音频图谱创建改为最后才把 audio 元素改道进 AudioContext（前面步骤失败不再出现「在播但没声音」），已改道后出错则兜底直连 destination；降级时频谱画布显示「可视化不可用（纯音频模式）」。",
+  "url": "https://aka.doubaocdn.com/s/sYxNvnrll6"
 }
