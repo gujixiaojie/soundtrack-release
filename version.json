@@ -1,6 +1,6 @@
 {
-  "version": "3.10.19",
-  "code": 60,
-  "notes": "修复：媒体键/播放按钮触发 audio.play() 失败时不再产生未捕获的 Promise 拒绝，统一由 safePlay 兜底（有 error 就换源，否则提示「无法播放该曲目」）；换源链耗尽回退文案改为按请求次数计数的「已换源 N 次」。",
-  "url": "https://aka.doubaocdn.com/s/j3JcUBJwUS"
+  "version": "3.10.20",
+  "code": 61,
+  "notes": "修复：safePlay 在换源链已无法接手时（retrySameSong 返回 false）补一句失败提示，不再静默；自动播放被策略拦截（NotAllowedError）时提示「请点一下播放键开始播放」，不再误报「无法播放该曲目」。",
+  "url": "https://aka.doubaocdn.com/s/cKmCNjXADG"
 }
