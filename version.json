@@ -1,6 +1,6 @@
 {
-  "version": "3.10.41",
-  "code": 82,
-  "notes": "经典下载抽屉补空态提示「还没有下载的歌曲。在歌单/榜单里点 ↓ 即可下载。」（addDlItem 原本就预留着移除 .dl-empty 的逻辑，空态节点漏放了）。",
-  "url": "https://aka.doubaocdn.com/s/ROVzFU1uyX"
+  "version": "3.10.42",
+  "code": 83,
+  "notes": "修「检查更新 → 去下载」在 APK 里点了没反应：新增原生桥 SoundtrackNative.openExternal 用系统浏览器打开；无原生桥时复制链接并提示。检查更新改为按 versionCode 比较。",
+  "url": "https://aka.doubaocdn.com/s/YfQ12tUxuH"
 }
