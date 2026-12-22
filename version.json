@@ -1,6 +1,6 @@
 {
-  "version": "3.10.31",
-  "code": 72,
-  "notes": "发现页「睡眠定时 / + 新建 / 检查更新」加高到 36px；LX 音源 URL 导入单次超时 20s → 12s，导入弹层加等待提示（「正在下载 / 初始化，最多约半分钟…」）；音源页「最近日志」跨天带日期（12/21 14:43）；删掉 lx_engine 未用 import。",
-  "url": "https://aka.doubaocdn.com/s/HVHIOtIwTQ"
+  "version": "3.10.32",
+  "code": 73,
+  "notes": "发现页头部小按钮（发现/搜索标签、320k 音质键、⤓ 下载、↻ 刷新、返回）统一加高到 36px；导入 LX 音源弹层提示行挪到标题下方（软键盘不再挡）；音源页日志时间列固定 70px 对齐；pyflakes 清理到 0 条。",
+  "url": "https://aka.doubaocdn.com/s/IN6oa1mqDo"
 }
