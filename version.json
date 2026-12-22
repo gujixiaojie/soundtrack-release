@@ -1,6 +1,6 @@
 {
-  "version": "3.10.20",
-  "code": 61,
-  "notes": "修复：safePlay 在换源链已无法接手时（retrySameSong 返回 false）补一句失败提示，不再静默；自动播放被策略拦截（NotAllowedError）时提示「请点一下播放键开始播放」，不再误报「无法播放该曲目」。",
-  "url": "https://aka.doubaocdn.com/s/cKmCNjXADG"
+  "version": "3.10.21",
+  "code": 62,
+  "notes": "修复：点歌播放被自动播放策略拦截（NotAllowedError）时与 safePlay 同口径提示「请点一下播放键开始播放」，不再误报「无法播放该曲目」；两处 audioCtx.resume() 补 catch，不再产生未捕获的 Promise 拒绝。",
+  "url": "https://aka.doubaocdn.com/s/XHvPlIxbRE"
 }
