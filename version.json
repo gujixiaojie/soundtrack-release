@@ -1,6 +1,6 @@
 {
-  "version": "3.10.66",
-  "code": 107,
-  "notes": "run_all.sh 加固：失败退出码 1、FAILED 计数、行首 FAIL 判定、glob 放宽 fixes_3*；修 3 个被旧 run_all 掩盖的过时断言；冒烟扩到 48 项覆盖下载中态/暂停/继续/失败/重试；全回归 67 脚本 975 项全 PASS；功能零改动。",
-  "url": "https://aka.doubaocdn.com/s/wJufUxT7nT"
+  "version": "3.10.67",
+  "code": 108,
+  "notes": "run_all.sh 校验分子==分母（0/1 exit 0 也拦）；lx_engine 桌面自动回退 tools/quickjs/libqjs.so（免手工拷贝且不重复进 APK）；discover.js 源码事实收敛到 tests/impl_contract.py，3160-3163 改用同一套事实；全回归 68 脚本 995 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/7rIOSbryJd"
 }
