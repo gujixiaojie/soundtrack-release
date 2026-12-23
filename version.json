@@ -1,6 +1,6 @@
 {
-  "version": "3.10.65",
-  "code": 106,
-  "notes": "冒烟脚本扩到搜索→结果→播放→下载真链路（假 EventSource 夹具 + 本地 WAV，34/34 PASS，实测 audio 真在播）；仓库新增 tests/run_all.sh 一键回归，66 个脚本 934 项全 PASS；功能代码无改动。",
-  "url": "https://aka.doubaocdn.com/s/QXT6ANkL0c"
+  "version": "3.10.66",
+  "code": 107,
+  "notes": "run_all.sh 加固：失败退出码 1、FAILED 计数、行首 FAIL 判定、glob 放宽 fixes_3*；修 3 个被旧 run_all 掩盖的过时断言；冒烟扩到 48 项覆盖下载中态/暂停/继续/失败/重试；全回归 67 脚本 975 项全 PASS；功能零改动。",
+  "url": "https://aka.doubaocdn.com/s/wJufUxT7nT"
 }
