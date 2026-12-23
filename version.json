@@ -1,6 +1,6 @@
 {
-  "version": "3.10.74",
-  "code": 115,
-  "notes": "3118～3125 迁入 impl_contract.playback_ui_facts（75 项，MIGRATED 45 / 基线 15）；run_all 汇总行必须整行唯一且数量恰好 1；装配树快照守卫扩展到 assets；全回归 75 脚本 1123 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/Dd8qPseZ3d"
+  "version": "3.10.75",
+  "code": 116,
+  "notes": "3104、3106、3108～3117 共 12 个旧测试迁入 impl_contract.lx_ui_facts（42 项，MIGRATED 57 / 基线仅剩 3）；run_all 只认最后一条非空输出行汇总并校验唯一；build_full 快照守卫改为 TREE_DIRS 清单循环；新增 3175；全回归 76 脚本 1135 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/UYEW4u7YUC"
 }
