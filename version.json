@@ -1,6 +1,6 @@
 {
-  "version": "3.10.51",
-  "code": 92,
-  "notes": "搜索连接中断后 45 秒不再误报「搜索超时」：es.onerror 补 finished=true 与 clearTimeout(watchdog)。",
-  "url": "https://aka.doubaocdn.com/s/RyMNNH6EEo"
+  "version": "3.10.52",
+  "code": 93,
+  "notes": "队列每行「移出队列 ✕」命中区 26×26 → 36×36（.q-del::after 四边 -5px）；空队列再点清空改为如实提示「队列已经是空的」。",
+  "url": "https://aka.doubaocdn.com/s/SzKeWGIEUk"
 }
