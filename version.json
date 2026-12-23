@@ -1,6 +1,6 @@
 {
-  "version": "3.10.70",
-  "code": 111,
-  "notes": "build_full.sh 默认回归门禁（失败中止，SKIP_TESTS=1 可跳过）+ 清理测试留在装配树的 __pycache__/musicdl_outputs；lint 扫描扩到 tests/*.py；3129～3135 迁入 impl_contract 事实层（基线 51→44）；全回归 71 脚本 1061 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/0WRM2JZDQh"
+  "version": "3.10.71",
+  "code": 112,
+  "notes": "run_all.sh 自动发现 tests/*_check.py 并加 SIGINT/EXIT trap 清理临时目录；3136～3141 迁入 impl_contract.mobile_ui_facts（MIGRATED 22 / 基线 38）；全回归 72 脚本 1080 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/bHxFHpBTnB"
 }
