@@ -1,6 +1,6 @@
 {
-  "version": "3.10.48",
-  "code": 89,
-  "notes": "LX 音源长按菜单按顺位裁剪：第 1 位不再显示置顶/上移、最后一位不再显示下移；「测试这个源」加锁，测试中再点提示「正在测试，请稍候」不重复发请求。",
-  "url": "https://aka.doubaocdn.com/s/2U5pT1gPTM"
+  "version": "3.10.49",
+  "code": 90,
+  "notes": "修复诊断页「复制诊断信息」按钮点了没反应：discover.js 里 copyText 被 3.10.42 的同名同步版覆盖导致 .then 报错，已删除重名版本，只保留带兜底的 Promise 版。",
+  "url": "https://aka.doubaocdn.com/s/87qUramuVh"
 }
