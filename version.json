@@ -1,6 +1,6 @@
 {
-  "version": "3.10.59",
-  "code": 100,
-  "notes": "下载管理每行点击在 ✕ 周围留 8px 缓冲死区：手指稍偏左不误触整行下载；点 ✕ 本体仍正常删除、点行其余区域正常下载。",
-  "url": "https://aka.doubaocdn.com/s/nZTT5RdeCd"
+  "version": "3.10.60",
+  "code": 101,
+  "notes": "检查更新：jsDelivr 镜像滞后时后台再核对 raw 源，真有新版本会弹出更新面板；镜像有新版本时立即弹出，已是最新版不被 raw 超时拖慢。",
+  "url": "https://aka.doubaocdn.com/s/21cgx9IBU1"
 }
