@@ -1,6 +1,6 @@
 {
-  "version": "3.10.57",
-  "code": 98,
-  "notes": "下载失败时点「失败 · 原因…」用 toast 显示完整原因；重试/完成后清理该点击与提示，不会弹旧错误。",
-  "url": "https://aka.doubaocdn.com/s/0SOkinPBPh"
+  "version": "3.10.58",
+  "code": 99,
+  "notes": "下载管理每行 ✕ 加连点锁：慢网连点只发一次删除请求，失败/异常后复位可再点，不再出现「已删除」被「删除失败」盖住。",
+  "url": "https://aka.doubaocdn.com/s/ASUMkrsld8"
 }
