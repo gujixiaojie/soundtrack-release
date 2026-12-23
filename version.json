@@ -1,6 +1,6 @@
 {
-  "version": "3.10.61",
-  "code": 102,
-  "notes": "下载管理 ✕ 周围 8px 缓冲死区点击现在弹轻提示「点右侧 ✕ 删除」，不再毫无反应；仍不触发下载也不删除。",
-  "url": "https://aka.doubaocdn.com/s/RYyCQzupXP"
+  "version": "3.10.62",
+  "code": 103,
+  "notes": "✕ 死区轻提示 2 秒节流，连点不反复重置 toast；检查更新多源补查同一新版本只弹一次面板。",
+  "url": "https://aka.doubaocdn.com/s/qkQvWq8hYK"
 }
