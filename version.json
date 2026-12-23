@@ -1,6 +1,6 @@
 {
-  "version": "3.10.62",
-  "code": 103,
-  "notes": "✕ 死区轻提示 2 秒节流，连点不反复重置 toast；检查更新多源补查同一新版本只弹一次面板。",
-  "url": "https://aka.doubaocdn.com/s/qkQvWq8hYK"
+  "version": "3.10.63",
+  "code": 104,
+  "notes": "检查更新后台多源补查按 code 取最高：同一版本只弹一次，后到高版本替换弹窗，低版本不覆盖。",
+  "url": "https://aka.doubaocdn.com/s/SRUXoQgiQp"
 }
