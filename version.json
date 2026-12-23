@@ -1,6 +1,6 @@
 {
-  "version": "3.10.63",
-  "code": 104,
-  "notes": "检查更新后台多源补查按 code 取最高：同一版本只弹一次，后到高版本替换弹窗，低版本不覆盖。",
-  "url": "https://aka.doubaocdn.com/s/SRUXoQgiQp"
+  "version": "3.10.64",
+  "code": 105,
+  "notes": "新增全流程冒烟脚本 tests/smoke_flow_check.py：自起临时后端 + 真 HTTP 健康检查 + 无头 Chromium 走首屏/切tab/下载抽屉/队列/歌词面板，本轮 22/22 PASS；功能代码无改动。",
+  "url": "https://aka.doubaocdn.com/s/NfQVOVNL5e"
 }
