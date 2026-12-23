@@ -1,6 +1,6 @@
 {
-  "version": "3.10.76",
-  "code": 117,
-  "notes": "事实层按域拆入 tests/facts/ 包（impl_contract 保留薄门面）；3164～3166 改用 release_version_facts，lint 基线清零 MIGRATED 60 / BASELINE 0；run_all stdout/stderr 分流，stderr 告警不再误杀；build_full 增 SNAPSHOT/TREES CLEAN 汇总；新增 3176；全回归 77 脚本 1153 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/8TePrMQTRe"
+  "version": "3.10.77",
+  "code": 118,
+  "notes": "run_all 对 stderr 打印 STDERR 提示与 STDERR_FILES 汇总（只提示不判失败）；lint 禁止普通测试绕过 impl_contract 直接导入 facts 包；build_full snapshot 用 SNAP_TREES 累计输出 SNAPSHOT: 2/2 trees；release_version_facts 兼容双引号与 gradle 等号写法；新增 3177；全回归 78 脚本 1168 项全 PASS，STDERR_FILES=0。",
+  "url": "https://aka.doubaocdn.com/s/FENZfOFeaC"
 }
