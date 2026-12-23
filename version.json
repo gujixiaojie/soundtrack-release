@@ -1,6 +1,6 @@
 {
-  "version": "3.10.68",
-  "code": 109,
-  "notes": "run_all 清理临时目录（实测残留 1473→0）；3127/3128/3146/3155/3156 迁入 impl_contract（共 9 个文件）+ 源码断言棘轮 lint（遗留 51 不增长）；deadzone 去 1400 魔法窗口；全回归 69 脚本 1018 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/iqWRPdXwTo"
+  "version": "3.10.69",
+  "code": 110,
+  "notes": "全部 68 个 fixes 测试 + lx_e2e 统一走 tests/_env.ensure_home（单跑不残留临时目录）；源码断言棘轮扩到 HTML/CSS（基线仍 51）；impl_contract hotword/download 事实支持传参自检；全回归 70 脚本 1037 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/HPq8LXhUhp"
 }
