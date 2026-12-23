@@ -1,6 +1,6 @@
 {
-  "version": "3.10.64",
-  "code": 105,
-  "notes": "新增全流程冒烟脚本 tests/smoke_flow_check.py：自起临时后端 + 真 HTTP 健康检查 + 无头 Chromium 走首屏/切tab/下载抽屉/队列/歌词面板，本轮 22/22 PASS；功能代码无改动。",
-  "url": "https://aka.doubaocdn.com/s/NfQVOVNL5e"
+  "version": "3.10.65",
+  "code": 106,
+  "notes": "冒烟脚本扩到搜索→结果→播放→下载真链路（假 EventSource 夹具 + 本地 WAV，34/34 PASS，实测 audio 真在播）；仓库新增 tests/run_all.sh 一键回归，66 个脚本 934 项全 PASS；功能代码无改动。",
+  "url": "https://aka.doubaocdn.com/s/QXT6ANkL0c"
 }
