@@ -1,6 +1,6 @@
 {
-  "version": "3.10.67",
-  "code": 108,
-  "notes": "run_all.sh 校验分子==分母（0/1 exit 0 也拦）；lx_engine 桌面自动回退 tools/quickjs/libqjs.so（免手工拷贝且不重复进 APK）；discover.js 源码事实收敛到 tests/impl_contract.py，3160-3163 改用同一套事实；全回归 68 脚本 995 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/7rIOSbryJd"
+  "version": "3.10.68",
+  "code": 109,
+  "notes": "run_all 清理临时目录（实测残留 1473→0）；3127/3128/3146/3155/3156 迁入 impl_contract（共 9 个文件）+ 源码断言棘轮 lint（遗留 51 不增长）；deadzone 去 1400 魔法窗口；全回归 69 脚本 1018 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/iqWRPdXwTo"
 }
