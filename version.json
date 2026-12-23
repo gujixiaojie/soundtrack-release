@@ -1,6 +1,6 @@
 {
-  "version": "3.10.69",
-  "code": 110,
-  "notes": "全部 68 个 fixes 测试 + lx_e2e 统一走 tests/_env.ensure_home（单跑不残留临时目录）；源码断言棘轮扩到 HTML/CSS（基线仍 51）；impl_contract hotword/download 事实支持传参自检；全回归 70 脚本 1037 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/HPq8LXhUhp"
+  "version": "3.10.70",
+  "code": 111,
+  "notes": "build_full.sh 默认回归门禁（失败中止，SKIP_TESTS=1 可跳过）+ 清理测试留在装配树的 __pycache__/musicdl_outputs；lint 扫描扩到 tests/*.py；3129～3135 迁入 impl_contract 事实层（基线 51→44）；全回归 71 脚本 1061 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/0WRM2JZDQh"
 }
