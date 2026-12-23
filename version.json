@@ -1,6 +1,6 @@
 {
-  "version": "3.10.49",
-  "code": 90,
-  "notes": "修复诊断页「复制诊断信息」按钮点了没反应：discover.js 里 copyText 被 3.10.42 的同名同步版覆盖导致 .then 报错，已删除重名版本，只保留带兜底的 Promise 版。",
-  "url": "https://aka.doubaocdn.com/s/87qUramuVh"
+  "version": "3.10.50",
+  "code": 91,
+  "notes": "睡眠定时修复：到点「放完这首停」绑定当时的歌，换歌后旧标记作废不再误停新歌；「立刻淡出」中途换歌/继续播时取消淡出并恢复音量。",
+  "url": "https://aka.doubaocdn.com/s/tbePmYqCDh"
 }
