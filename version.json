@@ -1,6 +1,6 @@
 {
-  "version": "3.10.56",
-  "code": 97,
-  "notes": "下载抽屉：失败后不再同时叠着「暂停+重试」两个按钮，失败文案移到左侧省略显示不压按钮；续传成功后按钮切回可点的「暂停」；暂停时清掉旧速度文字不再压住「继续」。",
-  "url": "https://aka.doubaocdn.com/s/7RUUgeV67S"
+  "version": "3.10.57",
+  "code": 98,
+  "notes": "下载失败时点「失败 · 原因…」用 toast 显示完整原因；重试/完成后清理该点击与提示，不会弹旧错误。",
+  "url": "https://aka.doubaocdn.com/s/0SOkinPBPh"
 }
