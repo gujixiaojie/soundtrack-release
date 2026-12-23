@@ -1,6 +1,6 @@
 {
-  "version": "3.10.72",
-  "code": 113,
-  "notes": "3142～3145/3147～3150 迁入 impl_contract.app_logic_facts（53 项，MIGRATED 30 / 基线 30）；lint 基线集中为 BASELINE/MIGRATED_COUNT 常量；build_full 接入装配树快照守卫（只清门禁新增文件，原文件被改/删即中止）；全回归 73 脚本 1098 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/ljTNWBUq3s"
+  "version": "3.10.73",
+  "code": 114,
+  "notes": "3151～3154/3157～3159 迁入 impl_contract.download_ux_facts（41 项，MIGRATED 37 / 基线 23）；run_all 拒绝 ==== 0/0 PASS ==== 汇总行；全回归 74 脚本 1110 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/rlgwBVCpFU"
 }
