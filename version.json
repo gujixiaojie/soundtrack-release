@@ -1,6 +1,6 @@
 {
-  "version": "3.10.53",
-  "code": 94,
-  "notes": "切歌后旧歌词请求失败不再把新歌歌词盖成「暂无歌词」：loadLyrics 的 catch 补 token !== currentToken 守卫。",
-  "url": "https://aka.doubaocdn.com/s/bUJ8kQU1k4"
+  "version": "3.10.54",
+  "code": 95,
+  "notes": "下载进度流断线自动重连 5 次（间隔 1.5s），仍失败显示「进度连接中断，点右侧重试」+「重试连接」按钮；终端状态（done/error/paused）不误重连。",
+  "url": "https://aka.doubaocdn.com/s/vr4UF1G5Lj"
 }
