@@ -1,6 +1,6 @@
 {
-  "version": "3.10.58",
-  "code": 99,
-  "notes": "下载管理每行 ✕ 加连点锁：慢网连点只发一次删除请求，失败/异常后复位可再点，不再出现「已删除」被「删除失败」盖住。",
-  "url": "https://aka.doubaocdn.com/s/ASUMkrsld8"
+  "version": "3.10.59",
+  "code": 100,
+  "notes": "下载管理每行点击在 ✕ 周围留 8px 缓冲死区：手指稍偏左不误触整行下载；点 ✕ 本体仍正常删除、点行其余区域正常下载。",
+  "url": "https://aka.doubaocdn.com/s/nZTT5RdeCd"
 }
