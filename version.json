@@ -1,6 +1,6 @@
 {
-  "version": "3.10.50",
-  "code": 91,
-  "notes": "睡眠定时修复：到点「放完这首停」绑定当时的歌，换歌后旧标记作废不再误停新歌；「立刻淡出」中途换歌/继续播时取消淡出并恢复音量。",
-  "url": "https://aka.doubaocdn.com/s/tbePmYqCDh"
+  "version": "3.10.51",
+  "code": 92,
+  "notes": "搜索连接中断后 45 秒不再误报「搜索超时」：es.onerror 补 finished=true 与 clearTimeout(watchdog)。",
+  "url": "https://aka.doubaocdn.com/s/RyMNNH6EEo"
 }
