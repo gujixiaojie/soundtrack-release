@@ -1,6 +1,6 @@
 {
-  "version": "3.10.52",
-  "code": 93,
-  "notes": "队列每行「移出队列 ✕」命中区 26×26 → 36×36（.q-del::after 四边 -5px）；空队列再点清空改为如实提示「队列已经是空的」。",
-  "url": "https://aka.doubaocdn.com/s/SzKeWGIEUk"
+  "version": "3.10.53",
+  "code": 94,
+  "notes": "切歌后旧歌词请求失败不再把新歌歌词盖成「暂无歌词」：loadLyrics 的 catch 补 token !== currentToken 守卫。",
+  "url": "https://aka.doubaocdn.com/s/bUJ8kQU1k4"
 }
