@@ -1,6 +1,6 @@
 {
-  "version": "3.10.79",
-  "code": 120,
-  "notes": "lint 的 facts 导入检查改用 AST，只拦真实 Import/ImportFrom/Call（含 import_module 别名），不误伤夹具示例字符串；run_all stderr 分类改按行匹配（Traceback 正文含 Warning 不误计）；新增 SHOW_STDERR=1 开关输出完整 stderr；新增 3179；全回归 80 脚本 1193 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/RF6VrmUFT3"
+  "version": "3.10.80",
+  "code": 121,
+  "notes": "lint 动态导入检查支持简单常量变量传播（name='facts.home'; import_module(name) 也拦）；run_all 新增 SHOW_STDERR_TAIL=N 与 SHOW_STDERR=1 配合只显示 stderr 末尾 N 行，非法值回落 full；新增 3180；全回归 81 脚本 1203 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/RkZ8HVmCkS"
 }
