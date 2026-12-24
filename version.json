@@ -1,6 +1,6 @@
 {
-  "version": "3.10.81",
-  "code": 122,
-  "notes": "lint 动态导入常量传播改为按源码位置取最近赋值（先 facts 后改普通模块名不再误报）；run_all STDERR_WARNINGS 兼容 WARNING:/[warn]；SHOW_STDERR_TAIL=0 合法（只打印标题行不打印正文）；新增 3181；全回归 82 脚本 1214 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/ZeukTslOlq"
+  "version": "3.10.82",
+  "code": 123,
+  "notes": "修两个下载管理真 bug：删已下载文件后同步摘除 DL_INDEX/dl_index.json 死条目；存储全清跳过正在下载的 .part（避免 os.replace ENOENT 整首失败）；新增 3182 回归；全回归 83 脚本 1225 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/lMDSmAAFs1"
 }
