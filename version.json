@@ -1,6 +1,6 @@
 {
-  "version": "3.10.92",
-  "code": 133,
-  "notes": "storage/clean 新增 parts_deleted 区分临时 .part 与成品数量，items 仍只含成品；doClean 按成品数和临时文件数分别提示，只有临时文件时提示「已清理 N 个临时文件」，不再把 .part 算成「首」；新增 3192；全回归 93 脚本 1346 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/WuVWPmaISe"
+  "version": "3.10.93",
+  "code": 134,
+  "notes": "doClean 增加 ok 严格校验：接口返回 ok:false 或非预期 JSON 时提示「清理失败：原因」并仍刷新存储/下载列表，不再误报「没有可清理的文件」；新增 3193；全回归 94 脚本 1355 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/VGXxrUR8N8"
 }
