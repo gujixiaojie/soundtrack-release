@@ -1,6 +1,6 @@
 {
-  "version": "3.10.101",
-  "code": 142,
-  "notes": "自建歌单重命名弹层回填当前名字并全选，旧名超过 24 字时自动放宽 maxlength 不截断；空名字点确定保持弹层并提示名字不能为空；新增 3202（14 项）；全回归 103 脚本 1452 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/VbWX2cWI8M"
+  "version": "3.10.102",
+  "code": 143,
+  "notes": "自建歌单禁止重名：新建同名被拦，加入歌单时复用同名歌单，重命名撞名保留弹层与输入；st_my_pl 本地脏数据按空列表兜底，写入失败有提示；新增 3203（14 项）；全回归 104 脚本 1466 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/OIapo9sxn0"
 }
