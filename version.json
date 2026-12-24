@@ -1,6 +1,6 @@
 {
-  "version": "3.10.86",
-  "code": 127,
-  "notes": "启动时剪枝 dl_index.json（死条目/越界路径/绝对路径/非法值剔除并写回，坏 JSON 自愈重写）；_dl_lookup 改走 _dl_path_under_base 校验，拒绝越界、绝对路径、不存在文件与指向下载目录外的软链；新增 3186；全回归 87 脚本 1278 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/h9EINqNIei"
+  "version": "3.10.87",
+  "code": 128,
+  "notes": "storage/clean 删除后顺带清理空的来源子目录（只动本次删过文件的直属目录，realpath 防软链越界，活跃下载任务目录受保护），响应新增 dirs_removed；run_download 改为先登记 path/tmp 再 makedirs，消除并发清空目录窗口；新增 3187；全回归 88 脚本 1291 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/3kaxsipmUu"
 }
