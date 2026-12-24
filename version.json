@@ -1,6 +1,6 @@
 {
-  "version": "3.10.96",
-  "code": 137,
-  "notes": "存储读取失败时徽标改为「存储 —」并清告警色，不再显示旧值；修复 storage/clean 小数 days 被 int() 截成 0 误清空全部下载：0.5/-0.5/1.9 直接 400「清理天数必须为整数」，30.0 合法，字符串/布尔/null 回落 30，显式 0 仍全清；新增 3196（12 项）与 3197（8 项）；全回归 98 脚本 1390 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/7wxuIrnMFT"
+  "version": "3.10.97",
+  "code": 138,
+  "notes": "统一存储统计与下载列表口径：_scan_downloads 只认 SAFE_EXT 成品音频与 .part，手工放进来源目录的说明.txt 等非音频不再算成「已下载」也不会被清理误删；_dl_tree 同步跳过无主体的隐藏文件（如 .mp3），避免出现删不掉的死行；新增 3198（12 项）；全回归 99 脚本 1402 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/4rYUbU2PWS"
 }
