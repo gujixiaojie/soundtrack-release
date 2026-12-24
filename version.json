@@ -1,6 +1,6 @@
 {
-  "version": "3.10.94",
-  "code": 135,
-  "notes": "loadDownloads 严格校验 ok 并显示「读取失败：原因」，接口返回 ok:false/非预期 JSON 时不再误渲染为空列表；打开面板先清空旧数量；新增 3194；全回归 95 脚本 1364 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/VBZ8e3N7yy"
+  "version": "3.10.95",
+  "code": 136,
+  "notes": "修复 storage/clean 负数 days 被钳成 0 误删全部下载的安全 bug：days < 0 直接返回 400「清理天数不能为负数」，不删任何文件/目录；显式 days=0 仍全清、非数字仍回落 30、超大仍钳到 3650；新增 3195；全回归 96 脚本 1370 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/bA2XPYJILl"
 }
