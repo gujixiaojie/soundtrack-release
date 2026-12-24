@@ -1,6 +1,6 @@
 {
-  "version": "3.10.89",
-  "code": 130,
-  "notes": "新增 _dl_path_has_symlink 逐段检查 rel，/api/downloads/delete 与 /api/downloads/file 显式拒绝软链文件、软链目录、.. 与绝对路径，避免经软链删除/读取目录内真实文件；新增 3189；全回归 90 脚本 1312 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/Z32X9zSE7p"
+  "version": "3.10.90",
+  "code": 131,
+  "notes": "/api/downloads/delete 拒绝 .part 与活跃临时文件，避免单曲删除打断下载/暂停任务；孤儿 .part 仍由 storage/clean days=0 清理并保护活跃 part；新增 3190；全回归 91 脚本 1320 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/Nm1bpBmACC"
 }
