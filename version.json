@@ -1,6 +1,6 @@
 {
-  "version": "3.10.84",
-  "code": 125,
-  "notes": "修复 3.10.83 索引旧快照乱序覆盖（改索引修改+落盘共用单 RLock）；_set_dl 淘汰释放 RESERVED_PATHS/DL_CTRL；storage/clean 返回 items/skipped，按时间清理/清空全部也会停播当前正在听的本地文件；新增 3184；全回归 85 脚本 1256 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/Mn47PPrBjL"
+  "version": "3.10.85",
+  "code": 126,
+  "notes": "_safe_name 改按 UTF-8 字节截断（每段 100B，成品/重名/临时 .part 均 <255 字节，避免长中文歌名 ENAMETOOLONG）；_set_dl 容量淘汰按 done→paused→活跃 分级且更新已有记录不误淘汰；仅剩活跃 part 时清理提示「没有可清理的成品（N 个下载中的保留）」；新增 3185；全回归 86 脚本 1269 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/hqYZzWUMgo"
 }
