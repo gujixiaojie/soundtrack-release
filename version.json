@@ -1,6 +1,6 @@
 {
-  "version": "3.10.83",
-  "code": 124,
-  "notes": "修下载管理 3 个真实问题：dl_index.json 写盘串行化+快照并改 RLock；storage 全清同时保护 paused .part；starting 阶段立即暂停竞态（保留暂停标记、提前存 tmp/token、resume 防重复）；删当前播放本地文件立即停播；新增 3183 回归；全回归 84 脚本 1244 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/se8Kye44Xd"
+  "version": "3.10.84",
+  "code": 125,
+  "notes": "修复 3.10.83 索引旧快照乱序覆盖（改索引修改+落盘共用单 RLock）；_set_dl 淘汰释放 RESERVED_PATHS/DL_CTRL；storage/clean 返回 items/skipped，按时间清理/清空全部也会停播当前正在听的本地文件；新增 3184；全回归 85 脚本 1256 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/Mn47PPrBjL"
 }
