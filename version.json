@@ -1,6 +1,6 @@
 {
-  "version": "3.10.78",
-  "code": 119,
-  "notes": "app_logic_facts 从 facts/layout.py 拆到 facts/app_logic.py（12 组事实输出零差异）；lint 追加拦截 importlib.import_module / __import__ 动态导入 facts 包；run_all stderr 按 Warning/Traceback 分类计数（STDERR_WARNINGS/STDERR_TRACEBACKS）并改用 bash 字符截断首行；新增 3178；全回归 79 脚本 1182 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/dsUp4M158l"
+  "version": "3.10.79",
+  "code": 120,
+  "notes": "lint 的 facts 导入检查改用 AST，只拦真实 Import/ImportFrom/Call（含 import_module 别名），不误伤夹具示例字符串；run_all stderr 分类改按行匹配（Traceback 正文含 Warning 不误计）；新增 SHOW_STDERR=1 开关输出完整 stderr；新增 3179；全回归 80 脚本 1193 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/RF6VrmUFT3"
 }
