@@ -1,6 +1,6 @@
 {
-  "version": "3.10.91",
-  "code": 132,
-  "notes": "修复下载接口可读/删 dl_index.json 并误删 DOWNLOAD_DIR 的 bug：新增 _dl_rel_parts 要求 rel 必须是 <来源目录>/<SAFE_EXT 成品音频>，delete 与 file 接口统一拒绝根目录文件、嵌套路径、非音频扩展名与 .part；新增 3191；全回归 92 脚本 1337 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/8phqZAMVVn"
+  "version": "3.10.92",
+  "code": 133,
+  "notes": "storage/clean 新增 parts_deleted 区分临时 .part 与成品数量，items 仍只含成品；doClean 按成品数和临时文件数分别提示，只有临时文件时提示「已清理 N 个临时文件」，不再把 .part 算成「首」；新增 3192；全回归 93 脚本 1346 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/WuVWPmaISe"
 }
