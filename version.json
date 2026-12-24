@@ -1,6 +1,6 @@
 {
-  "version": "3.10.99",
-  "code": 140,
-  "notes": "下载失败条目的「重试」按钮启动失败后恢复可点：token 过期/丢失、断网、缺 download_id、仅 Wi-Fi 拦截时不再卡在禁用的「重试中…」；新增 dlRetryReset 与 3200（13 项）；全回归 101 脚本 1425 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/0LIrU3a4P1"
+  "version": "3.10.100",
+  "code": 141,
+  "notes": "发现页「全部播放 / 重新排队」异常不再卡死：单曲 resolve/入队抛错由 worker 捕获后继续排其余歌曲，外层 finally 一律恢复按钮与 state.working；全失败提示排队失败、部分成功保留已排入队列，新增 3201（13 项）；全回归 102 脚本 1438 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/P3Ai6WITNd"
 }
