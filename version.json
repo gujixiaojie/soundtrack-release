@@ -1,6 +1,6 @@
 {
-  "version": "3.10.105",
-  "code": 146,
-  "notes": "搜索历史 st_hist、收藏歌单 st_pl_fav、电台黑名单 st_fm_ban_* 三处本地数组加 Array.isArray 脏数据兜底与类型过滤，脏存储下 pushHist/plFavHas/renderPlFav/fmBanParam/fmBanAdd 不再抛错；plFavToggle 改为先写存储后提示，写入失败提示「本地存储写入失败，可能是空间不足」并恢复列表，不再假报收藏成功；新增 3206（19 项）；全回归 107 脚本 1514 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/W1gU2ZfpZl"
+  "version": "3.10.106",
+  "code": 147,
+  "notes": "搜索历史 pushHist 写入本地存储失败时提示一次「本地存储写入失败，搜索历史本次不会保存」（同会话只弹一次，已有历史不变）；电台「不喜欢」fmBanAdd 返回写入成败，banFm 失败时不再假报已记下，改为提示「本地存储写入失败，本次先跳过，不会记住不爱听」，仍本次跳过；新增 3207（14 项）；全回归 108 脚本 1528 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/OX78p04buj"
 }
