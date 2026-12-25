@@ -1,6 +1,6 @@
 {
-  "version": "3.10.107",
-  "code": 148,
-  "notes": "电台口味 st_fm_taste 启动读取只接受 TASTES 合法 key，脏值/空格/原型名回到 all，顶部口味条不再一个都不高亮；口味切换写入本地存储失败时本次仍切开，但提示「本地存储写入失败，重启后不会保留」，不再假报已保存；新增 3208（13 项）；全回归 109 脚本 1541 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/yzDNPzPFqm"
+  "version": "3.10.108",
+  "code": 149,
+  "notes": "仅 Wi-Fi 下载开关 initWifiOnly 读写 localStorage 全部包 try/catch：读抛错不拖垮 app.js 启动，按未开启处理并提示存储不可用；写入失败回退勾选到上次已保存值并提示「本地存储写入失败，开关未生效（重启后也不会保留）」，不再出现界面显示已开启但实际不拦截；新增 3209（12 项）；全回归 110 脚本 1553 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/scQyH3m6Pe"
 }
