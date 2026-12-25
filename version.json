@@ -1,6 +1,6 @@
 {
-  "version": "3.10.103",
-  "code": 144,
-  "notes": "自建歌单加歌/移出/删除在本地存储写入失败时直接止步，不提示成功、不刷新界面，数据保持原样；越界移除直接返回；新增 3204（13 项）；全回归 105 脚本 1479 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/wmn32urEoi"
+  "version": "3.10.104",
+  "code": 145,
+  "notes": "收藏/最近播放本地脏数据按对象数组过滤兜底；saveLib 写入失败回滚两个 key 并提示；收藏、取消收藏、记录最近、移除最近保存失败时回滚内存、不提示成功、不刷新；新增 3205（16 项）；全回归 106 脚本 1495 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/wfaNdmaCkR"
 }
