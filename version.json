@@ -1,6 +1,6 @@
 {
-  "version": "3.10.135",
-  "code": 176,
-  "notes": "英文歌名自带下划线＋中文歌手（《Love_Story_晴天.mp3》）拆分纠正：_local_split_name 首段纯英文且多段下划线时，从第一段含中文处切开，前面连续英文段用 _ 拼回歌名、中文及之后作为歌手（Love_Story_晴天 → 歌名 Love_Story / 歌手 晴天）；首段中文《晴天_周杰伦_温岚》、纯英文《Love_Story》、含「 - 」及去重后缀规则不变。新增 3236（17 项）；全回归 137 脚本 2007 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/ReR9bk2pKp"
+  "version": "3.10.136",
+  "code": 177,
+  "notes": "下载任务去重：同一首歌已有 starting/downloading/pausing/paused 任务时，再点下载直接返回原 download_id（in_progress=true + status），不再并发起第二条线程、不再落出《歌名 - 歌手 (1).mp3》；本地已下载且已有同路径 done 记录时复用同一条记录；error/done 记录不拦截，本地文件删掉仍走原下载流程。前端收到 in_progress 提示“正在下载中/已暂停”不新增列表行，trackDownload 原签名不变。新增 3237（21 项）；全回归 138 脚本 2028 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/UHsjwUoUM0"
 }
