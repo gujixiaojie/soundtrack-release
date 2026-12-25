@@ -1,6 +1,6 @@
 {
-  "version": "3.10.119",
-  "code": 160,
-  "notes": "下载文件手动改名后仍命中本地缓存：_dl_lookup 失配时扫描下载目录按文件名找回同一首歌（歌名 - 歌手 / 歌手 - 歌名 / 歌名.mp3 / 歌名_歌手 等，有边界不误配、同分多候选不瞎猜、软链忽略），修回 dl_index 并落盘；无关改名清掉失效索引。运行中手动拷入的文件也免重启命中。新增 3220（13 项）；全回归 121 脚本 1776 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/FwSlSjVho9"
+  "version": "3.10.120",
+  "code": 161,
+  "notes": "本地下载四处修复：①「我的下载」补齐 SAFE_EXT 全集（ogg/opus/wma/ape/mp4 也会显示），与下载管理、存储统计同口径；② 标题含「 - 」时用 rsplit 拆对歌手（Love - Remix - 周杰伦 → 歌名 Love - Remix）；③「我的下载」跳过软链目录/文件与隐藏空名文件，不再出现点不开的死行；④ 改成完全无关的名字时读音频内嵌标签（ID3/Vorbis 歌名+歌手）兜底匹配并修回 dl_index，多候选/无标签不瞎猜。新增 3221（11 项）；全回归 122 脚本 1787 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/Z9UdUWn1XV"
 }
