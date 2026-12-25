@@ -1,6 +1,6 @@
 {
-  "version": "3.10.134",
-  "code": 175,
-  "notes": "已下载歌曲再点下载不再重复拉取：/api/download 启动线程前先 _dl_lookup，本地命中即 os.stat 取大小、刷新落盘指纹并写一条 status=done 记录，直接返回 {download_id, already_local: true}，不再生成 (1) 重复文件、无有效直链也能完成；前端用 item.dataset.alreadyLocal 标记，完成时显示「已在本地」并提示「这首歌已在本地，无需重复下载」，trackDownload 原签名和重连逻辑不变。新增 3235（15 项）；全回归 136 脚本 1990 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/OsUL9k7PzY"
+  "version": "3.10.135",
+  "code": 176,
+  "notes": "英文歌名自带下划线＋中文歌手（《Love_Story_晴天.mp3》）拆分纠正：_local_split_name 首段纯英文且多段下划线时，从第一段含中文处切开，前面连续英文段用 _ 拼回歌名、中文及之后作为歌手（Love_Story_晴天 → 歌名 Love_Story / 歌手 晴天）；首段中文《晴天_周杰伦_温岚》、纯英文《Love_Story》、含「 - 」及去重后缀规则不变。新增 3236（17 项）；全回归 137 脚本 2007 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/ReR9bk2pKp"
 }
