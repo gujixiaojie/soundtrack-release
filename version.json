@@ -1,6 +1,6 @@
 {
-  "version": "3.11.11",
-  "code": 197,
-  "notes": "批量下载无 sid 榜单/歌单提速：新增批量搜索并发预解析池（默认 4 路并发，可设 SOUNDTRACK_BATCH_SEARCH_WORKERS 1~8），对缺 token 且无数字 sid 的条目提前并行搜索；同一歌名+歌手+音质 query 在预解析与下载队列线程间 in-flight 合并，只真正搜索一次；成功结果缓存 15 分钟（token 在 REGISTRY 失效自动作废重搜），失败结果短缓存 45 秒，失败重试按钮会先清掉失败缓存再真实重搜；搜索受 BoundedSemaphore 限流，避免批量预解析打爆上游。新增 fixes_3257 回归测试 15 项（含 8 条无 sid 并发峰值 4、每 query 仅搜 1 次、缓存命中与过期重搜、失败缓存与 retry 清理），全量回归 159 脚本 2413 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/bAtNWUUOV0"
+  "version": "3.11.12",
+  "code": 198,
+  "notes": "批量队列取消/清理记录：新增 POST /api/download/batch/<id>/cancel（两步确认，终止未开始/解析中/下载中条目，正在下载单曲暂停保留 .part，重复调用幂等）与 DELETE /api/download/batch/<id>（仅删除已结束批次记录，不删音频文件，运行中返回 409）；取消态落盘恢复后仍保持 canceled 不会自动重跑或被后台线程改回完成，已取消批次拒绝重试；取消后无 sid 预解析停止派发新搜索；下载抽屉新增取消/清理按钮与清理 localStorage；已修复已完成含失败条目时仍可重试失败。新增 fixes_3258 回归测试 20 项，UI E2E 65 项，全量回归 160 脚本 2437 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/J6Fw4UZ70C"
 }
