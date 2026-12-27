@@ -1,6 +1,6 @@
 {
-  "version": "3.11.4",
-  "code": 190,
-  "notes": "整曲缓存完善：缓存键加入时长区分同名 Live/Remix，残留 .part 超 30 分钟自动清理；新增 /api/stream/cache/stats 与 /api/stream/cache/clear，设置页「空间与排错 → 存储」可看占用并一键清空整曲缓存（不影响已下载歌曲）；预取网络失败后下次切歌可重试。新增 3250 回归测试 17 项；全量回归 152 脚本 2271 项全 PASS，STDERR_*=0，3.11.4 APK 已构建校验。",
-  "url": "https://aka.doubaocdn.com/s/AY5gOX0ACs"
+  "version": "3.11.5",
+  "code": 191,
+  "notes": "整曲缓存覆盖更多入口：新增边播边落盘（_StreamCacheWriter），/api/stream 冷路径整曲与预热续拉路径在播放的同时写入磁盘缓存，播完校验长度与音频魔数后原子入库；局部 Range 拖动不写缓存，客户端中途断开或上游截断自动丢弃；同一首正在预下载时 tee 自动跳过。Android 启动器默认开启。新增 3251 回归测试 19 项；全量回归 153 脚本 2290 项全 PASS，STDERR_*=0，3.11.5 APK 已构建校验。",
+  "url": "https://aka.doubaocdn.com/s/8QOdfwM5oz"
 }
