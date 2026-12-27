@@ -1,6 +1,6 @@
 {
-  "version": "3.10.143",
-  "code": 184,
-  "notes": "容量淘汰不再兜底驱逐活动下载任务：_pick_evict_id 只挑 done/error → paused → 状态未知的非活动记录，starting/downloading/pausing 一律不淘汰；无候选返回 None，_set_dl 允许临时超出 DL_MAX（软上限），等任务结束/暂停后下一条新记录再按优先级回收，避免线程失联、进度记录消失、完成时连锁误淘汰。新增 3244（15 项），同步更新 3243/3185；全回归 145 脚本 2123 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/2Clvpzrmlq"
+  "version": "3.10.144",
+  "code": 185,
+  "notes": "本地下载查找加目录树负缓存：新增 _dl_tree_sig（只 listdir 名字 + stat 源目录，不逐文件 stat/不读标签）与 _DL_NEG_CACHE（上限 1000、TTL 600s、LRU）；同一首没下载的歌反复点播，目录树没变时第二次起直接返回 None 不再全目录扫描；文件增删/改名令签名变化整体失效，TTL 过期自动重扫，索引正命中清旧负缓存，空目录树不写缓存。新增 3245（20 项），同步更新 3230 源码断言；全回归 146 脚本 2143 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/QCNU2gLT61"
 }
