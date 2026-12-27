@@ -1,6 +1,6 @@
 {
-  "version": "3.11.2",
-  "code": 188,
-  "notes": "酷狗歌词源修复：旧版 krcs/search 返回空候选时，自动用 song_search_v2 取歌曲 FileHash 与 Duration 后再查歌词，网易云 + 酷狗双源实时搜索恢复；修正酷狗候选 duration 毫秒换算（269792 → 4:30），空结果不再缓存以便下次重试。新增 3248 回归测试 10 项；全量回归 150 脚本 2232 项全 PASS，STDERR_*=0，3.11.2 APK 已构建校验。",
-  "url": "https://aka.doubaocdn.com/s/fZ9RgVeUN4"
+  "version": "3.11.3",
+  "code": 189,
+  "notes": "整曲流式磁盘 LRU 缓存 + 下一首预下载：切歌后后台预取队列下一首整曲到磁盘（默认 8 首 / 120MB / 单文件 60MB，按 mtime 淘汰），/api/stream 命中直接 send_file 支持 Range 拖动与断网重播；HTML/非音频拒绝入缓存，同一首并发预取去重，坏缓存自动作废。新增 3249 回归测试 22 项；全量回归 151 脚本 2254 项全 PASS，STDERR_*=0，3.11.3 APK 已构建校验。",
+  "url": "https://aka.doubaocdn.com/s/rRpmNkF2fU"
 }
