@@ -1,6 +1,6 @@
 {
-  "version": "3.10.141",
-  "code": 182,
-  "notes": "启动下载 POST /api/download 加 20 秒超时并区分错误提示：AbortController + setTimeout(20000) 超时 abort，fetch 与 r.json() 包在 try/finally 里确保清定时器；超时提示“下载启动超时，请检查网络后重试”，普通断网/解析异常提示“网络异常，请检查连接后重试”，后端 error 与缺 download_id 仍原样/原提示；失败/超时都恢复按钮 busy 与重试按钮。新增 3242（15 项），同步更新 3200 文案断言；全回归 143 脚本 2093 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/gyaY2D3HZR"
+  "version": "3.10.142",
+  "code": 183,
+  "notes": "下载记录被容量/过期淘汰时清理 paused/pausing 残留 .part：_set_dl 在 TTL 清理与容量淘汰两处收集 paused/pausing 记录的 tmp，出锁后与 _release_path/DL_CTRL 清理一起 os.remove，避免暂停任务被挤出 200 条后磁盘残留无法续传的半截文件；downloading 等仍在写的记录不删（由下载线程 finally 收尾）。新增 3243（14 项），全回归 144 脚本 2107 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/YQfHYUm0v9"
 }
