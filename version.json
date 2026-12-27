@@ -1,6 +1,6 @@
 {
-  "version": "3.11.12",
-  "code": 198,
-  "notes": "批量队列取消/清理记录：新增 POST /api/download/batch/<id>/cancel（两步确认，终止未开始/解析中/下载中条目，正在下载单曲暂停保留 .part，重复调用幂等）与 DELETE /api/download/batch/<id>（仅删除已结束批次记录，不删音频文件，运行中返回 409）；取消态落盘恢复后仍保持 canceled 不会自动重跑或被后台线程改回完成，已取消批次拒绝重试；取消后无 sid 预解析停止派发新搜索；下载抽屉新增取消/清理按钮与清理 localStorage；已修复已完成含失败条目时仍可重试失败。新增 fixes_3258 回归测试 20 项，UI E2E 65 项，全量回归 160 脚本 2437 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/J6Fw4UZ70C"
+  "version": "3.11.13",
+  "code": 199,
+  "notes": "批量下载跨重启断点续传：batch_state.json 为未完成条目保存 download_id 与相对 DOWNLOAD_DIR 的 resume_tmp/resume_path（仍不落 runtime token）；App 被杀/重启后校验路径位于下载目录、非空 .part 存在，再重新解析 token 并重建 paused 下载记录，复用现有 .part 发 Range 断点续传（不是从头下载）；目标成品已存在则直接标记已在本地 skipped；越界路径、缺失/空 .part 自动回退普通新下载；取消批次不恢复续传。新增 fixes_3259 回归测试 27 项（含模拟重启拼接 200B 与真实 run_download+本地 HTTP 服务器 Range: bytes=5- 实测），全量回归 161 脚本 2464 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/BTNUn5JVvg"
 }
