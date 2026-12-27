@@ -1,6 +1,6 @@
 {
-  "version": "3.10.142",
-  "code": 183,
-  "notes": "下载记录被容量/过期淘汰时清理 paused/pausing 残留 .part：_set_dl 在 TTL 清理与容量淘汰两处收集 paused/pausing 记录的 tmp，出锁后与 _release_path/DL_CTRL 清理一起 os.remove，避免暂停任务被挤出 200 条后磁盘残留无法续传的半截文件；downloading 等仍在写的记录不删（由下载线程 finally 收尾）。新增 3243（14 项），全回归 144 脚本 2107 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/YQfHYUm0v9"
+  "version": "3.10.143",
+  "code": 184,
+  "notes": "容量淘汰不再兜底驱逐活动下载任务：_pick_evict_id 只挑 done/error → paused → 状态未知的非活动记录，starting/downloading/pausing 一律不淘汰；无候选返回 None，_set_dl 允许临时超出 DL_MAX（软上限），等任务结束/暂停后下一条新记录再按优先级回收，避免线程失联、进度记录消失、完成时连锁误淘汰。新增 3244（15 项），同步更新 3243/3185；全回归 145 脚本 2123 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/2Clvpzrmlq"
 }
