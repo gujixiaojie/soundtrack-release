@@ -1,6 +1,6 @@
 {
-  "version": "3.10.140",
-  "code": 181,
-  "notes": "下载标签缓存上限 400 → 2000（与 DL_FP_MAX 对齐）：本地曲库超过 400 首时点播未下载歌曲触发 _dl_find_renamed 标签兜底全目录扫描不再因 400 条 LRU 抖动反复读 ID3/Vorbis 标签；满额仍逐个淘汰最久没用的 1 条、命中移表尾、负缓存 None 限制不变。新增 3241（12 项），3233 适配上限常量；全回归 142 脚本 2078 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/6O6rawIbvF"
+  "version": "3.10.141",
+  "code": 182,
+  "notes": "启动下载 POST /api/download 加 20 秒超时并区分错误提示：AbortController + setTimeout(20000) 超时 abort，fetch 与 r.json() 包在 try/finally 里确保清定时器；超时提示“下载启动超时，请检查网络后重试”，普通断网/解析异常提示“网络异常，请检查连接后重试”，后端 error 与缺 download_id 仍原样/原提示；失败/超时都恢复按钮 busy 与重试按钮。新增 3242（15 项），同步更新 3200 文案断言；全回归 143 脚本 2093 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/gyaY2D3HZR"
 }
