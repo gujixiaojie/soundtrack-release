@@ -1,6 +1,6 @@
 {
-  "version": "3.10.139",
-  "code": 180,
-  "notes": "暂停的下载不再被 2 小时 TTL 清掉并修复过期暂停死循环：新增 _dl_paused_resumable（token 仍在 REGISTRY 且 .part 存在才算可续传），_set_dl 的 TTL 清理跳过 paused；_dl_claim_or_reuse 对 paused 可续传的长期保留复用、暂停超 2 小时仍可 /resume；不可续传（token 过期或 .part 丢失）的 paused 自动摘除记录、清 DL_CTRL、释放路径占位、删残留 .part 并重新开始下载。新增 3240（11 项），同步更新 3184/3237/3239；全回归 141 脚本 2066 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/NI1YYNUN2k"
+  "version": "3.10.140",
+  "code": 181,
+  "notes": "下载标签缓存上限 400 → 2000（与 DL_FP_MAX 对齐）：本地曲库超过 400 首时点播未下载歌曲触发 _dl_find_renamed 标签兜底全目录扫描不再因 400 条 LRU 抖动反复读 ID3/Vorbis 标签；满额仍逐个淘汰最久没用的 1 条、命中移表尾、负缓存 None 限制不变。新增 3241（12 项），3233 适配上限常量；全回归 142 脚本 2078 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/6O6rawIbvF"
 }
