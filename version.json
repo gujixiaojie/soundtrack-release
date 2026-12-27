@@ -1,6 +1,6 @@
 {
-  "version": "3.11.6",
-  "code": 192,
-  "notes": "新增 7 段均衡器（60Hz~12kHz，原声/流行/摇滚/人声/低音 5 个预设 + 自定义 ±12dB），接入 Web Audio BiquadFilter 链，设置持久化并随备份恢复；修复 Android 返回键未先关闭均衡器/播放队列抽屉的问题。新增 3252 回归测试 15 项，全量回归 154 脚本 2315 项全 PASS，3.11.6 APK 已构建校验。",
-  "url": "https://aka.doubaocdn.com/s/QUaQey7qCC"
+  "version": "3.11.7",
+  "code": 193,
+  "notes": "新增单曲手动换源 / 选版本：播放页「换源」按钮打开侧栏，基于 /api/app/alt_sources 并发搜索 QQ音乐/网易云/酷狗/酷我/咪咕/波点 6 源，按同名同歌手、同名异歌手、近似版本排序并标注无损/Live/Remix 标签，点选即替换当前曲目与队列位置并播放；修复单字候选误匹配；换源面板接入互斥与 Android 返回键关闭。新增 3253 回归测试 13 项 + UI E2E 4 项，全量回归 155 脚本 2332 项全 PASS，3.11.7 APK 已构建校验。",
+  "url": "https://aka.doubaocdn.com/s/eBUoJvP9ci"
 }
