@@ -1,6 +1,6 @@
 {
   "version": "3.11.13",
   "code": 199,
-  "notes": "批量下载跨重启断点续传：batch_state.json 为未完成条目保存 download_id 与相对 DOWNLOAD_DIR 的 resume_tmp/resume_path（仍不落 runtime token）；App 被杀/重启后校验路径位于下载目录、非空 .part 存在，再重新解析 token 并重建 paused 下载记录，复用现有 .part 发 Range 断点续传（不是从头下载）；目标成品已存在则直接标记已在本地 skipped；越界路径、缺失/空 .part 自动回退普通新下载；取消批次不恢复续传。新增 fixes_3259 回归测试 27 项（含模拟重启拼接 200B 与真实 run_download+本地 HTTP 服务器 Range: bytes=5- 实测），全量回归 161 脚本 2464 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/BTNUn5JVvg"
+  "notes": "批量下载跨重启断点续传：batch_state.json 为未完成条目保存 download_id 与相对 DOWNLOAD_DIR 的 resume_tmp/resume_path（仍不落 runtime token）；App 被杀/重启后校验路径位于下载目录、非空 .part 存在，再重新解析 token 并重建 paused 下载记录，复用现有 .part 发 Range 断点续传（不是从头下载）；目标成品已存在则直接标记已在本地 skipped，同时补登 done 下载记录保证「保存到本地」/api/file 可用并清理遗留 .part；越界路径、缺失/空 .part 自动回退普通新下载；取消批次不恢复续传。新增 fixes_3259 回归测试 29 项（含模拟重启拼接 200B、真实 run_download+本地 HTTP 服务器 Range: bytes=5- 实测、已成品跳过保存链接实测），全量回归 161 脚本 2466 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/BJnVTv5wQU"
 }
