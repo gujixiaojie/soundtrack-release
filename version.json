@@ -1,6 +1,6 @@
 {
-  "version": "3.11.1",
-  "code": 187,
-  "notes": "歌词搜索提速与竞态修复：网易云/酷狗手动搜词改并发并加 4 秒总预算（不再串行等待约 7 秒），单源异常/超时不拖慢另一源；切歌时立即作废上一首的搜词候选，同曲手动选词生效后迟到的自动取词不再覆盖歌词。新增 3247 回归测试 12 项；全量回归 149 脚本 2222 项全 PASS，STDERR_*=0，3.11.1 APK 已构建校验。",
-  "url": "https://aka.doubaocdn.com/s/tygUIV21aI"
+  "version": "3.11.2",
+  "code": 188,
+  "notes": "酷狗歌词源修复：旧版 krcs/search 返回空候选时，自动用 song_search_v2 取歌曲 FileHash 与 Duration 后再查歌词，网易云 + 酷狗双源实时搜索恢复；修正酷狗候选 duration 毫秒换算（269792 → 4:30），空结果不再缓存以便下次重试。新增 3248 回归测试 10 项；全量回归 150 脚本 2232 项全 PASS，STDERR_*=0，3.11.2 APK 已构建校验。",
+  "url": "https://aka.doubaocdn.com/s/fZ9RgVeUN4"
 }
