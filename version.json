@@ -1,6 +1,6 @@
 {
-  "version": "3.11.10",
-  "code": 196,
-  "notes": "批量下载队列可靠性增强：①批次队列原子落盘（batch_state.json，不落 token），App 被杀/重启后未完成批次自动恢复为待处理并续跑，已完成批次可查、超 TTL 自动清理；②token 过期自动按有效 token → 数字 sid 直解 → 歌名+歌手搜索兜底重新解析，暂停超过 30 分钟继续也能续上；③失败条目新增「重试失败（N）」按钮与 POST /api/download/batch/<id>/retry，只重跑 error 条目，已完成/已跳过不重下；④批次完成的歌曲自动合并进下载抽屉单曲列表（带「保存到本地」按钮，按 download_id 去重）。新增 fixes_3256 回归测试 19 项 + UI E2E 3 项，全量回归 158 脚本 2398 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/4HGBfbs0V9"
+  "version": "3.11.11",
+  "code": 197,
+  "notes": "批量下载无 sid 榜单/歌单提速：新增批量搜索并发预解析池（默认 4 路并发，可设 SOUNDTRACK_BATCH_SEARCH_WORKERS 1~8），对缺 token 且无数字 sid 的条目提前并行搜索；同一歌名+歌手+音质 query 在预解析与下载队列线程间 in-flight 合并，只真正搜索一次；成功结果缓存 15 分钟（token 在 REGISTRY 失效自动作废重搜），失败结果短缓存 45 秒，失败重试按钮会先清掉失败缓存再真实重搜；搜索受 BoundedSemaphore 限流，避免批量预解析打爆上游。新增 fixes_3257 回归测试 15 项（含 8 条无 sid 并发峰值 4、每 query 仅搜 1 次、缓存命中与过期重搜、失败缓存与 retry 清理），全量回归 159 脚本 2413 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/bAtNWUUOV0"
 }
