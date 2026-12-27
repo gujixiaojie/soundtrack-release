@@ -1,6 +1,6 @@
 {
-  "version": "3.10.138",
-  "code": 179,
-  "notes": "下载活动任务「查 + 占位」原子化并修复过期记录拦截：DL_LOCK 改 RLock，新增 _dl_claim_or_reuse 在同一临界区内遍历同 key 活动任务（仅认 now-updated<=DL_TTL 的记录）并当场写 starting 占位；超过 2 小时没更新的 paused/downloading/pausing/starting 旧记录不再一直返回 in_progress 把歌挡住，会被新占位顺带清理。8 线程并发 POST 同一首歌全部返回同一 download_id、仅 1 条记录。新增 3239（16 项）、3237 扩容到 22 项；全回归 140 脚本 2055 项全 PASS，STDERR_*=0。",
-  "url": "https://aka.doubaocdn.com/s/yrzeZrMtcN"
+  "version": "3.10.139",
+  "code": 180,
+  "notes": "暂停的下载不再被 2 小时 TTL 清掉并修复过期暂停死循环：新增 _dl_paused_resumable（token 仍在 REGISTRY 且 .part 存在才算可续传），_set_dl 的 TTL 清理跳过 paused；_dl_claim_or_reuse 对 paused 可续传的长期保留复用、暂停超 2 小时仍可 /resume；不可续传（token 过期或 .part 丢失）的 paused 自动摘除记录、清 DL_CTRL、释放路径占位、删残留 .part 并重新开始下载。新增 3240（11 项），同步更新 3184/3237/3239；全回归 141 脚本 2066 项全 PASS，STDERR_*=0。",
+  "url": "https://aka.doubaocdn.com/s/NI1YYNUN2k"
 }
