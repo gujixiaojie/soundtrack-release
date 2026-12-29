@@ -1,6 +1,6 @@
 {
-  "version": "3.11.17",
-  "code": 203,
-  "notes": "换源体验增强 II：换源面板新增筛选条——「只看精确版本」一键过滤 live/Remix/近似版本与同名不同歌手；每个出现的音源生成可点标签，点一下隐藏该源全部候选、再点恢复，排除源与精确筛选均持久化在本机（st_alt_hide_src / st_alt_exact），面板右上有「重置」一键清空；候选点击索引改为可见列表索引，全部被筛掉时给出恢复提示；原 3.11.15 偏好源置顶与「上次选用」标记保持不变。新增 fixes_3263 回归 22 项（Node 实跑筛选/持久化/兜底逻辑），UI E2E 72/72 PASS（新增精确筛选、隐藏源、重开持久化、重置 5 项），全量 165 脚本 2559 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/PVJDsQAwcA"
+  "version": "3.11.18",
+  "code": 204,
+  "notes": "WebDAV 云备份：备份面板新增可选 WebDAV 区，支持填写网盘/NAS 目录地址与账号（密码默认不保存，勾选仅本机记住且不随备份导出）；「测试连接」走 PROPFIND Depth 0，上传自动 PROPFIND+按需 MKCOL+PUT 并校验 ≤5MB 声轨备份 JSON，「读取云端备份」列目录只展示 soundtrack-backup-*.json 并按时间倒序，点一条下载校验后只填入文本框、仍需确认点「恢复备份」，不自动覆盖本地；后端仅用 requests 标准方法，限制 ≤5MB、文件名净化、401/403/404/500/超时/损坏均明确报错；上传时 LX 读取失败仍带本地数据并提示。新增 fixes_3264 回归 49 项（真实本地假 WebDAV 服务器 + Node 实跑前端交互），旧备份/换源/偏好回归与 UI 72/72 PASS，全量 166 脚本 2608 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/nxIdx6xmVo"
 }
