@@ -1,6 +1,6 @@
 {
-  "version": "3.11.14",
-  "code": 200,
-  "notes": "暂停批次跨重启保留：batch_state.json 新增 paused 标志，加载时识别 status=paused / paused=true（已取消仍优先保持 canceled），恢复为 paused 且不启动批次控制器与预解析线程、不自动下载，.part 与 download_id/相对续传路径保留；点继续后已下部分按 Range 接续、未开始条目正常下载；兼容旧版 status=paused 无 paused 字段。修复暂停提示只统计已暂停条目显示「还有 0 首待继续」，前端改为 paused+pending。新增 fixes_3260 回归 19 项（真实暂停、模拟重启保持暂停且零下载调用、点继续续传拼 200B、旧落盘兼容），旧回归与 UI 65/65 PASS，全量 162 脚本 2485 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/xQLvts4h9U"
+  "version": "3.11.15",
+  "code": 201,
+  "notes": "换源偏好记忆 + 暂停重试不偷跑：手动换源点候选后记住上次选用音源（st_alt_src），下次打开换源面板同档内把该源置顶并标「上次选用」（精确版本仍优先）；修复暂停批次点「重试失败」会解除暂停并启动控制器的问题：现在暂停中 retry 只把失败条目重置为待下，保持 paused、不启动下载/预解析线程，点「继续」后暂停项按 Range 续传、重试项新下。新增 fixes_3261 回归 20 项（实时暂停重试零线程零调用、点继续 200B 续传、重启暂停批次重试、未暂停对照）与 UI 67/67（含偏好置顶），全量 163 脚本 2507 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/op1koCVrhF"
 }
