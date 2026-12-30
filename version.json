@@ -1,6 +1,6 @@
 {
-  "version": "3.11.69",
-  "code": 255,
-  "notes": "配色卡双节点 Tab 焦点循环：配色卡与关闭按钮之间按 Tab / Shift+Tab 双向循环切换，Esc 仍关闭并归还原色块；新增隐藏读屏说明并通过 aria-describedby 关联，关闭时移除属性；新增 fixes_3315 回归 15 项，全量 217 脚本 3537 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/5SO0x7xSJX"
+  "version": "3.11.70",
+  "code": 256,
+  "notes": "备份恢复预览 LX 明细的 8 位脚本指纹支持点击「复制指纹」按钮，只复制指纹本身不含源码/地址/口令；成功提示已复制指纹、失败提示长按手动复制；按钮带 data-fp 与含序号和指纹的 aria-label；新增 fixes_3316 回归 19 项，全量 218 脚本 3556 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/Dh7lR3it2g"
 }
