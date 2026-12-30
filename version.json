@@ -1,6 +1,6 @@
 {
-  "version": "3.11.61",
-  "code": 247,
-  "notes": "EQ 全部预设导入预览增加增益对比：覆盖槽位在旧名→新名下方显示 7 段增益“旧 / 新 / 差”三行（±12 dB 钳制、带符号、最多 1 位小数，差异全 0 显示无变化），新增槽位不显示；旧增益缺失或长度异常安全跳过；新增 fixes_3307 回归 11 项，全量 209 脚本 3420 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/ugmLrZqMut"
+  "version": "3.11.62",
+  "code": 248,
+  "notes": "EQ 增益对比补充频段说明：覆盖槽位的差异块顶部新增“频 60 / 150 / 400 / 1k / 2.4k / 6k / 12k Hz”一行，与旧/新/差三组一一对应；EQ_BANDS 缺失或长度异常时回退默认频段串；读屏 aria-label 补充“频段 60 到 12000Hz”；新增 fixes_3308 回归 12 项，全量 210 脚本 3432 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/YDRXsUJEtr"
 }
