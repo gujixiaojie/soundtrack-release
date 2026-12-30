@@ -1,6 +1,6 @@
 {
-  "version": "3.11.57",
-  "code": 243,
-  "notes": "配色卡焦点体验完善：键盘 Enter/空格展开配色卡时自动把焦点移入卡片（region），Escape 收起后焦点归还原色块；鼠标点击色块不抢焦点，鼠标展开后 Escape 仍可正常收起；新增 fixes_3303 回归 12 项，全量 205 脚本 3367 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/s05PvG9fVJ"
+  "version": "3.11.58",
+  "code": 244,
+  "notes": "一键瘦身策略记忆与恢复默认：选择保留靠前/靠后新增后写入 localStorage，下次打开主题整包预览自动沿用；新增“恢复默认”按钮一键回到保留靠前新增（tail）并写回存储；localStorage 不可用或值非法时安全回退 tail，不报错、不阻塞导入；新增 fixes_3304 回归 12 项，全量 206 脚本 3379 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/maCMDRlNGT"
 }
