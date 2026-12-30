@@ -1,6 +1,6 @@
 {
-  "version": "3.11.59",
-  "code": 245,
-  "notes": "瘦身策略随备份迁移：配置备份导出加入 st_theme_slim_strategy，换机/恢复后保留上次选择的瘦身策略；恢复时严格校验仅接受 tail/head，其它值整份中止并指出键名，不写入任何数据；新增 fixes_3305 回归 14 项，全量 207 脚本 3393 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/sCjNVoFCBj"
+  "version": "3.11.60",
+  "code": 246,
+  "notes": "配色卡关闭按钮与焦点约束：配色卡内新增“关闭”按钮，鼠标展开后点关闭或按 Escape 都会隐藏卡片并把焦点还给触发色块；配色卡内按 Tab/Shift+Tab 焦点留在关闭按钮，不逃出卡片，色块上按 Tab 不受影响；修复鼠标展开未记录返回色块的问题；新增 fixes_3306 回归 16 项，全量 208 脚本 3409 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/NSAJn2VqPz"
 }
