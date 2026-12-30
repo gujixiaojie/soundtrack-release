@@ -1,6 +1,6 @@
 {
-  "version": "3.11.66",
-  "code": 252,
-  "notes": "备份恢复预览 LX 音源明细补充只读信息：每行显示脚本大小（UTF-8 字节，KB/MB）以及服务端地址、口令是否已配置，不显示任何明文；列表补充 role=list/listitem 与 aria-label；新增 fixes_3312 回归 16 项，全量 214 脚本 3493 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/WnTAVtuHoD"
+  "version": "3.11.67",
+  "code": 253,
+  "notes": "备份恢复预览 LX 明细补充文件名与序号：每行以 #1 起顺序编号，显示备份里的文件名（去首尾空格、空显示未记录文件名、最多 80 字符，纯文本写入），保留脚本大小与地址/口令配置状态；新增 fixes_3313 回归 14 项，全量 215 脚本 3507 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/1s15rkvx2s"
 }
