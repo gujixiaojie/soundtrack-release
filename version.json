@@ -1,6 +1,6 @@
 {
-  "version": "3.11.56",
-  "code": 242,
-  "notes": "主题方案预览配色色块支持键盘与读屏操作：渲染后升级为 role=button、tabindex=0 的可聚焦按钮（去除 aria-hidden，带 aria-label/aria-controls/aria-expanded），Enter 或空格展开/切换配色卡，Escape 收起，勾选变化与点击切换同步 aria-expanded；配色卡补充 region/tabindex 与 focus-visible 焦点轮廓；新增 fixes_3302 回归 12 项，全量 204 脚本 3355 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/BMlNBwCeWL"
+  "version": "3.11.57",
+  "code": 243,
+  "notes": "配色卡焦点体验完善：键盘 Enter/空格展开配色卡时自动把焦点移入卡片（region），Escape 收起后焦点归还原色块；鼠标点击色块不抢焦点，鼠标展开后 Escape 仍可正常收起；新增 fixes_3303 回归 12 项，全量 205 脚本 3367 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/s05PvG9fVJ"
 }
