@@ -1,6 +1,6 @@
 {
-  "version": "3.11.68",
-  "code": 254,
-  "notes": "备份恢复预览 LX 明细补充脚本指纹：每行显示基于 UTF-8 字节的 FNV-1a 32 位 8 位小写十六进制指纹，用于核对备份脚本与本地是否一致，不输出源码正文；无 TextEncoder 时手工 UTF-8 回退结果一致；新增 fixes_3314 回归 15 项，全量 216 脚本 3522 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/3aKDpLExKq"
+  "version": "3.11.69",
+  "code": 255,
+  "notes": "配色卡双节点 Tab 焦点循环：配色卡与关闭按钮之间按 Tab / Shift+Tab 双向循环切换，Esc 仍关闭并归还原色块；新增隐藏读屏说明并通过 aria-describedby 关联，关闭时移除属性；新增 fixes_3315 回归 15 项，全量 217 脚本 3537 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/5SO0x7xSJX"
 }
