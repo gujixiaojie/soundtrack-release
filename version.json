@@ -1,6 +1,6 @@
 {
-  "version": "3.11.55",
-  "code": 241,
-  "notes": "EQ 全部分享码导入改为先预览确认：逐条列出将覆盖/新增的槽位与名称（覆盖显示旧名→新名），并提示未提到的槽位保持不变；点确认才写入并清空匹配输入框，取消/非法码/导出/关闭均衡器都会清理预览；新增 fixes_3301 回归 16 项，全量 203 脚本 3343 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/U8Wl8d7aUN"
+  "version": "3.11.56",
+  "code": 242,
+  "notes": "主题方案预览配色色块支持键盘与读屏操作：渲染后升级为 role=button、tabindex=0 的可聚焦按钮（去除 aria-hidden，带 aria-label/aria-controls/aria-expanded），Enter 或空格展开/切换配色卡，Escape 收起，勾选变化与点击切换同步 aria-expanded；配色卡补充 region/tabindex 与 focus-visible 焦点轮廓；新增 fixes_3302 回归 12 项，全量 204 脚本 3355 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/BMlNBwCeWL"
 }
