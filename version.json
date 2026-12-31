@@ -1,6 +1,6 @@
 {
-  "version": "3.11.77",
-  "code": 263,
-  "notes": "版本自检：lint_versions 校验测试里的 versionCode / APP_VERSION_CODE / CODE / versionName / APP_VERSION 字面量与当前版本一致，防止升版本漏改；备份预览本地多出音源清单可一键复制（序号/名称/8 位指纹/启用状态，不含源码地址口令）；修正两处历史标签里的旧版本码；新增 fixes_3323 回归 16 项，全量 225 脚本 3678 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/zToB3rpcq3"
+  "version": "3.11.78",
+  "code": 264,
+  "notes": "睡眠常用自定义可按组删除：新增 removeSleepCustom（校验参数、删一组保序、删到 0 组清掉本地键、写入失败仍删内存并提示），睡眠弹层新增「管理常用自定义（N 组）」子弹层逐组删除，不影响沿用上次自定义与当前定时；弹层管理入口按可见常用自定义计数，只剩隐藏项时只保留清空入口；新增 fixes_3324 回归 15 项，全量 226 脚本 3693 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/mYpIVIXaeI"
 }
