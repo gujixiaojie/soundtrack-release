@@ -1,6 +1,6 @@
 {
-  "version": "3.11.78",
-  "code": 264,
-  "notes": "睡眠常用自定义可按组删除：新增 removeSleepCustom（校验参数、删一组保序、删到 0 组清掉本地键、写入失败仍删内存并提示），睡眠弹层新增「管理常用自定义（N 组）」子弹层逐组删除，不影响沿用上次自定义与当前定时；弹层管理入口按可见常用自定义计数，只剩隐藏项时只保留清空入口；新增 fixes_3324 回归 15 项，全量 226 脚本 3693 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/mYpIVIXaeI"
+  "version": "3.11.79",
+  "code": 265,
+  "notes": "版本断言 lint 扩展：新增字典取值（get('code') / ['code'] / get('version') / ['version']）与 VER == 'x.y.z' 断言检查，version 只对与当前主版本同系列的 App 版本生效，不误伤 1.0.1 / 1.2.3 等第三方源夹具版本；同步修复 3.11.78 升级后 facts 与测试里遗漏的版本字面量（discover_ver/theme_ver/batch_dl_ver 等）；新增 fixes_3325 回归 12 项，全量 227 脚本 3705 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/VqnW2xVprw"
 }
