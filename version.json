@@ -1,6 +1,6 @@
 {
-  "version": "3.11.84",
-  "code": 270,
-  "notes": "WebDAV 手动「上传到云端」前新增确认弹层「上传到云端前确认」：显示脱敏后的目标地址（去账号/查询串/锚点）、明文或已加密（口令不上传）、将上传的本地数据项数与前 5 个键名、LX 音源个数与前 3 个名称（含禁用数/读取失败·超时·跳过说明）以及云端保留份数与清理说明；点「确认上传」才发起上传，点「取消」不上传并提示已取消；自动备份不弹确认。更新 fixes_3267 并新增 fixes_3330 回归，全量 232 脚本 3759 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/QgnMj0t7x4"
+  "version": "3.11.85",
+  "code": 271,
+  "notes": "新增版本升级工具 tools/bump_version.py：一条命令同步 app.py / discover.js / build.gradle 及全部测试与 facts 的版本名、版本码与测试标签（支持 --dry-run 演练、--check 版本一致性与 lint 自检，非法版本号/版本码拒绝写入，非版本数字不误改）；tests/run_all.sh 在遍历测试前先跑版本/标签 lint 预检，版本漂移几秒内失败且不执行任何测试脚本。新增 fixes_3331 回归 15 项，全量 233 脚本 3774 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/Og2HNmXQhw"
 }
