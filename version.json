@@ -1,6 +1,6 @@
 {
-  "version": "3.11.85",
-  "code": 271,
-  "notes": "新增版本升级工具 tools/bump_version.py：一条命令同步 app.py / discover.js / build.gradle 及全部测试与 facts 的版本名、版本码与测试标签（支持 --dry-run 演练、--check 版本一致性与 lint 自检，非法版本号/版本码拒绝写入，非版本数字不误改）；tests/run_all.sh 在遍历测试前先跑版本/标签 lint 预检，版本漂移几秒内失败且不执行任何测试脚本。新增 fixes_3331 回归 15 项，全量 233 脚本 3774 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/Og2HNmXQhw"
+  "version": "3.11.86",
+  "code": 272,
+  "notes": "WebDAV 云端备份列表点一条「读入」前新增确认弹层「读取云端备份前确认」：显示文件名、大小（KB/MB/未知）、修改时间、已加密（需填加密口令解密）或未加密明文，以及当前文本框已有内容时提示读入将覆盖现有文本；点「确认读入」才下载并解密填入文本框（仍需再点「恢复备份」），点「取消」不下载、不覆盖并提示已取消；actionSheet 不可用时直接读入兜底。更新 fixes_3267 并新增 fixes_3332 回归，全量 234 脚本 3789 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/NEmd5D76zu"
 }
