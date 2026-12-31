@@ -1,6 +1,6 @@
 {
-  "version": "3.11.80",
-  "code": 266,
-  "notes": "版本断言 lint 扫描范围扩展到 tests/facts/*.py：facts 里的 discover_ver / theme_ver / batch_dl_ver 与 APP_VERSION 系列字面量若与当前版本不一致即报错（路径带 facts/ 前缀），杜绝升版本漏改 facts；新增 fixes_3326 回归 9 项，全量 228 脚本 3714 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/ghdMY2Y4wQ"
+  "version": "3.11.81",
+  "code": 267,
+  "notes": "版本断言 lint 增补测试标签版本文案检查：chk 标签里的「版本 3.11.x / N」「3.11.x/N」「versionCode N / 3.11.x」等当前系列版本对必须与当前版本名+版本码一致（历史 3.10.x 文档标签不追改）；同步把约 120 处测试标签统一到 3.11.81/267；新增 fixes_3327 回归 9 项，全量 229 脚本 3723 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/wQBiF8hrWT"
 }
