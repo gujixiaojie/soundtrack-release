@@ -1,6 +1,6 @@
 {
-  "version": "3.11.76",
-  "code": 262,
-  "notes": "备份恢复预览 LX 比对增强：本地无同名时按 8 位脚本指纹识别改了名的同内容音源（本地同内容：原名）；并汇总本地多出、备份中没有的 LX 音源（最多列 5 个名称，只含名称不泄漏源码/地址/口令）；新增 fixes_3322 回归 22 项，全量 224 脚本 3662 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/RCnw3JU3lc"
+  "version": "3.11.77",
+  "code": 263,
+  "notes": "版本自检：lint_versions 校验测试里的 versionCode / APP_VERSION_CODE / CODE / versionName / APP_VERSION 字面量与当前版本一致，防止升版本漏改；备份预览本地多出音源清单可一键复制（序号/名称/8 位指纹/启用状态，不含源码地址口令）；修正两处历史标签里的旧版本码；新增 fixes_3323 回归 16 项，全量 225 脚本 3678 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/zToB3rpcq3"
 }
