@@ -1,6 +1,6 @@
 {
-  "version": "3.11.117",
-  "code": 303,
-  "notes": "修复 FM「一直听」行多一个「不喜欢」按钮导致 .dv-row 网格出现隐式第 8 列、各宽度歌名与操作区挤压/溢出的问题：FM 分支在创建 banBtn 前给行加 dv-fmrow 类；基础/701–1100/≥1101 三档均设为 8 列，≤360px 隐藏时长后为 7 列并收紧封面 36、播放/下载 34、更多 28、ban 28 与 gap/padding，窄屏规则合并进原有单一 max-width:360px 媒体块避免覆盖冲突。新增 fixes_3362 6/6 与 fm_row_grid_cols 事实，全量 264 脚本 4217 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/qsedN1LQJW"
+  "version": "3.11.118",
+  "code": 304,
+  "notes": "重构优化：自建歌单重名后缀生成抽成公共函数 uniqueMyPlName(base)，最近播放快照与智能歌单快照共用（base、base (2)、base (3)…），去掉两处重复 seq 循环；新增 fixes_3363 10/10 与 playlist_unique_name 事实；同步三份旧快照测试加载公共 helper 并在 Node 中覆盖无重名/连续重名/空号/空白 trim/大小写边界；顺带修复上轮 FM 测试依赖 JS 注释版本号导致升级后误报的问题。全量 265 脚本 4227 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/NBwpHOXFei"
 }
