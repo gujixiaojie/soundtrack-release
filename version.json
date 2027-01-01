@@ -1,6 +1,6 @@
 {
-  "version": "3.11.126",
-  "code": 312,
-  "notes": "批量刷新加逐份进度：refreshAllCopyPls 目标改为带歌单名的 {id,name}，每份开刷前提示「正在刷新 3/8：周杰伦精选 (2)」，返回值新增 progress 数组记录本次逐份文案；歌单缺名时回落到「副本 <srcId>」。汇总仍为「已刷新全部 N 份副本」或「已刷新 X/N 份副本，其余保持原样」。新增 fixes_3371 11/11 与 copy_batch_progress 事实，全量 273 脚本 4334 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/vXbsDrTUPs"
+  "version": "3.11.127",
+  "code": 313,
+  "notes": "批量刷新进度改固定条：新增 copyProgressText/copyProgShow/copyProgSet/copyProgDone，在「我的」顶部（自建歌单行之前）插入 .dv-copy-prog 进度条，实时显示「3/8 · 周杰伦精选 (2) · 成功 2 · 失败 1」，成功/失败计数随进度累计；结束时条内改为汇总并在 2.5 秒后自动收起；批量过程不再逐条刷 toast，只保留最后一条汇总，progress 数组仍返回供诊断。样式含单行省略与浅色主题。新增 fixes_3372 15/15 与 copy_progress_bar 事实，全量 274 脚本 4349 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/apW06HJ48u"
 }
