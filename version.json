@@ -1,6 +1,6 @@
 {
-  "version": "3.11.112",
-  "code": 298,
-  "notes": "切后台/息屏暂停下载进度 SSE、回前台自动重连：visibilitychange 隐藏与 pagehide 时关闭活动下载进度流并清理重连计时器，条目标记挂起并提示「已切后台，回前台自动刷新进度…」，error/done 条目不动；后台期间 trackDownload 不再新建 EventSource；回前台与 pageshow 时仅恢复挂起且非终态条目、重新拉取最新进度并继续沿用单流单计时器。下载任务本身在后端继续，不影响下载。新增 fixes_3357 11/11 回归与 dl_sse_background_pause 事实，全量 259 脚本 4170 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/948fMZ8dvB"
+  "version": "3.11.113",
+  "code": 299,
+  "notes": "整单下载批次轮询随可见性暂停/恢复：visibilitychange 隐藏与 pagehide 时清除轮询定时器并挂起，挂起期间 pollDlBatch 不再发请求或排新定时器；在途请求回来仍更新快照但不续排；回前台与 pageshow 时恢复并立即拉一次当前批次最新快照，完成/取消/异常终态不重复轮询，暂停且无活动条目的批次刷新一次后停止；批次下载任务在后端继续。新增 fixes_3358 11/11 回归与 dl_batch_poll_visibility_pause 事实，全量 260 脚本 4181 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/S2ACsYeTY1"
 }
