@@ -1,6 +1,6 @@
 {
-  "version": "3.11.135",
-  "code": 321,
-  "notes": "刷新中角标让位给「刷新中…」：副本卡片 meta 改为三元——正在刷新时显示蓝色「刷新中…」（.dv-busy），不再叠橙色「待重试 · 5 分前」；刷新结束失败则恢复「待重试 · 刚刚/5 分前」，成功则角标消失。新增深/浅色 .dv-busy 样式、fixes_3380 14/14 与 copy_busy_badge 事实，全量 282 脚本 4467 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/PbV9CahV4m"
+  "version": "3.11.136",
+  "code": 322,
+  "notes": "失败角标上的「5 分前」随时间自动走动：新增 copyFailTick / copyFailTimerSync，「我的」里存在失败副本时每 30 秒一跳，只就地改 .dv-stale 角标文字（textContent），不重绘整张列表；正在刷新的副本跳过、后台 document.hidden 时不动、全部成功或列表清空即 clearInterval，不重复开定时器；Node 测试环境用 unref 防止 #038 号定时器拖住进程退出。新增 fixes_3381 15/15 与 copy_fail_autotime 事实，全量 283 脚本 4482 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/vMWkOF5xWD"
 }
