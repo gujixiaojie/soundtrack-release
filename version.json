@@ -1,6 +1,6 @@
 {
-  "version": "3.11.113",
-  "code": 299,
-  "notes": "整单下载批次轮询随可见性暂停/恢复：visibilitychange 隐藏与 pagehide 时清除轮询定时器并挂起，挂起期间 pollDlBatch 不再发请求或排新定时器；在途请求回来仍更新快照但不续排；回前台与 pageshow 时恢复并立即拉一次当前批次最新快照，完成/取消/异常终态不重复轮询，暂停且无活动条目的批次刷新一次后停止；批次下载任务在后端继续。新增 fixes_3358 11/11 回归与 dl_batch_poll_visibility_pause 事实，全量 260 脚本 4181 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/S2ACsYeTY1"
+  "version": "3.11.114",
+  "code": 300,
+  "notes": "听歌报告分享摘要新增「附带最近 7 天」开关：报告弹层新增全宽开关按钮（默认开，显示开/关与 aria-pressed），持久化到 st_report_daily，关闭后分享摘要不再输出最近 7 天每日听歌行但保留统计与最常听歌曲/歌手，开启恢复；写入失败保持实际状态并提示；备份键与恢复校验支持 st_report_daily 仅接受 0/1。新增 fixes_3359 12/12 回归与 report_share_daily_toggle 事实，全量 261 脚本 4193 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/LRax2HiXNB"
 }
