@@ -1,6 +1,6 @@
 {
-  "version": "3.11.132",
-  "code": 318,
-  "notes": "失败原因与时间可查：srcFail 从布尔升级为 {at, reason}，刷新失败时记录时间戳与原因（订阅暂时取不到 / 订阅里没有歌曲 / 本地存储写入失败 / 刷新出错），成功自动清除；新增 copyFailAgo 与 copyFailTip，卡片 tooltip 显示「上次用订阅刷新没成功（5 分钟前 · 订阅暂时取不到），点「待重试」或长按可重试」，旧数据里的 srcFail:1 仍按失败处理并退回原句。新增 fixes_3377 15/15 与 copy_fail_reason 事实，全量 279 脚本 4424 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/WO55vNWPJV"
+  "version": "3.11.133",
+  "code": 319,
+  "notes": "角标带上失败时间：新增 copyFailBadge(pl)，卡片角标从「待重试」变为「待重试 · 刚刚 / 5 分前 / 2 小时前 / 3 天前」，不用长按也能看出隔了多久；copyFailAgo 增加 short 参数（角标用「分前」省宽，tooltip 仍用完整「分钟前」）；旧布尔标记 srcFail:1 或缺 at 时仍退回纯「待重试」。新增 fixes_3378 16/16 与 copy_stale_ago 事实，全量 280 脚本 4440 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/2GMR7JzF76"
 }
