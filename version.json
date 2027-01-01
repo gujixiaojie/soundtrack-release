@@ -1,6 +1,6 @@
 {
-  "version": "3.11.118",
-  "code": 304,
-  "notes": "重构优化：自建歌单重名后缀生成抽成公共函数 uniqueMyPlName(base)，最近播放快照与智能歌单快照共用（base、base (2)、base (3)…），去掉两处重复 seq 循环；新增 fixes_3363 10/10 与 playlist_unique_name 事实；同步三份旧快照测试加载公共 helper 并在 Node 中覆盖无重名/连续重名/空号/空白 trim/大小写边界；顺带修复上轮 FM 测试依赖 JS 注释版本号导致升级后误报的问题。全量 265 脚本 4227 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/NBwpHOXFei"
+  "version": "3.11.119",
+  "code": 305,
+  "notes": "播放队列上限支持自定义 20–500 首：新增 QL_MIN/QL_MAX 与 queueLimitValue 归一（整数解析、越界夹到边界、非法返回 null），queueLimit/applyQueueLimit 统一走归一；队列上限弹层在三档快捷项下增加自定义输入框（数字键盘、3 位上限、自定义值回显）与「设为该上限」按钮，支持回车提交、非法输入提示不写入、越界提示已按范围取值、输入框点击不穿透关闭；备份校验 st_queue_limit 从固定 50/100/200 放宽为 20–500 区间整数。新增 fixes_3364 14/14 与 queue_limit_custom 事实，并同步 fixes_3355 归一后语义；全量 266 脚本 4242 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/xzTvvQpBOv"
 }
