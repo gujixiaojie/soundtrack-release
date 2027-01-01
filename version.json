@@ -1,6 +1,6 @@
 {
-  "version": "3.11.106",
-  "code": 292,
-  "notes": "统一关闭歌手 SSE 并隔离旧流：回到发现首页 / 打开诊断、电台、其他歌手、榜单、歌单、自建歌单、智能歌单、本地下载、热门歌手、一直听、随便听听、LX 音源时都会关闭旧歌手 SSE 并清空流式补队状态；新流使用局部引用并在 result/done/onerror 校验当前流，旧流迟到结果不会写入新列表、不会误关新流或清空新列表。新增 fixes_3352 回归，全量 254 脚本 4102 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/btFNxbUx7p"
+  "version": "3.11.107",
+  "code": 293,
+  "notes": "搜索与下载 SSE 生命周期加固：搜索 runSearch 的 watchdog/result/source_done/source_error/done/onerror 全部校验当前 searchES === es，旧搜索迟到事件不再往新搜索里加歌、不改状态、不误清 searchES；下载 trackDownload 同一行只保留一条进度流与一个重连定时器，重连/重试/续传重复调用先清旧资源，done/error/paused 终端清理引用，迟到 onerror 不重复重连。新增 fixes_3353 回归，全量 255 脚本 4122 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/s9PajcaC61"
 }
