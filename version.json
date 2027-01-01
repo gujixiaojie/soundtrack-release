@@ -1,6 +1,6 @@
 {
-  "version": "3.11.131",
-  "code": 317,
-  "notes": "点「待重试」角标就地重刷：失败副本卡片上的橙色角标变成可点按钮（手型 + 虚线下划线 + 负 margin 抵消的 3px 热区），点它直接对该副本调 retryOneCopy → refreshCopyPl，沿用并发保护与 srcFail 标记；成功后内容替换、角标消失，仍失败则保留角标；点击会 stopPropagation 不会误触打开歌单。tooltip 改为「点「待重试」或长按可重试」。新增 fixes_3376 17/17 与 copy_stale_tap 事实（假 DOM 端到端：点角标→真实刷新→角标消失），全量 278 脚本 4409 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/pnzwGLYUZx"
+  "version": "3.11.132",
+  "code": 318,
+  "notes": "失败原因与时间可查：srcFail 从布尔升级为 {at, reason}，刷新失败时记录时间戳与原因（订阅暂时取不到 / 订阅里没有歌曲 / 本地存储写入失败 / 刷新出错），成功自动清除；新增 copyFailAgo 与 copyFailTip，卡片 tooltip 显示「上次用订阅刷新没成功（5 分钟前 · 订阅暂时取不到），点「待重试」或长按可重试」，旧数据里的 srcFail:1 仍按失败处理并退回原句。新增 fixes_3377 15/15 与 copy_fail_reason 事实，全量 279 脚本 4424 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/WO55vNWPJV"
 }
