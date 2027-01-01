@@ -1,6 +1,6 @@
 {
-  "version": "3.11.125",
-  "code": 311,
-  "notes": "副本刷新防重复 + 批量刷新：新增 copyRefreshing 标记与 copyRefreshingOn()，同一副本刷新未完成时再点会被拦并提示「这个副本正在刷新，稍等一下」，卡片 meta 实时显示「· 刷新中…」，刷新结束必定释放标记；刷新主体拆为 refreshCopyPlBody(id,quiet)。新增 refreshAllCopyPls() 串行刷新全部副本，全部成功提示「已刷新全部 N 份副本」，有失败则「已刷新 X/N 份副本，其余保持原样」，无副本时引导先「同步为新副本」；长按菜单在副本多于 1 份时出现「刷新全部副本」。新增 fixes_3370 12/12 与 copy_refresh_batch 事实，全量 272 脚本 4323 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/xPgSpUer5E"
+  "version": "3.11.126",
+  "code": 312,
+  "notes": "批量刷新加逐份进度：refreshAllCopyPls 目标改为带歌单名的 {id,name}，每份开刷前提示「正在刷新 3/8：周杰伦精选 (2)」，返回值新增 progress 数组记录本次逐份文案；歌单缺名时回落到「副本 <srcId>」。汇总仍为「已刷新全部 N 份副本」或「已刷新 X/N 份副本，其余保持原样」。新增 fixes_3371 11/11 与 copy_batch_progress 事实，全量 273 脚本 4334 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/vXbsDrTUPs"
 }
