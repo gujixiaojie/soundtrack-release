@@ -1,6 +1,6 @@
 {
-  "version": "3.11.121",
-  "code": 307,
-  "notes": "订阅歌单同步分两种落点：syncSubToMyPl(p, mode) 新增 copy 模式，长按菜单拆成「同步到同名歌单」(merge，只并进新歌、不删已有) 与「同步为新副本」(copy，另建一份，重名经 uniqueMyPlName 自动加 (2)/(3)，原歌单完全不动)；提示区分「已同步 N 首到「X」」「已另存副本「X」(N 首)」「X 已经是最新的」，取不到歌单或写盘失败时不新建、不谎报成功。新增 fixes_3366 13/13 与 sub_sync_copy 事实，全量 268 脚本 4268 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/Uc4cVM6JBU"
+  "version": "3.11.122",
+  "code": 308,
+  "notes": "订阅副本可「用订阅最新刷新」：copy 落点会给歌单记下 srcId/src/srcName，自建歌单卡片meta显示「· 副本」；长按菜单新增「用订阅最新刷新」→ refreshCopyPl(id) 用订阅当前曲目整份替换（不是增量），按 sid|标题|歌手 顺序去重，改名不动、id 不动，提示「已用订阅最新内容刷新「X」（N 首）」；订阅取不到/返回空/写盘失败一律保持副本原样，非副本歌单拒绝刷新并说明「没有可刷新的来源」。新增 fixes_3367 14/14 与 copy_refresh 事实，全量 269 脚本 4282 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/T69DYCboU4"
 }
