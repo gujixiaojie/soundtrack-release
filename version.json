@@ -1,6 +1,6 @@
 {
-  "version": "3.11.120",
-  "code": 306,
-  "notes": "定时主题错过后回前台补切并明确提示：新增 themeTickMark 记录上次检查时刻与 themePhaseAt / themeMissedSwitch / themeMissedText / resumeScheduledThemeCheck；回前台时逐分钟比对(上次检查,现在]区间内最后一次定时切换点，补切后 toast 告知「定时主题在后台错过了 HH:MM 的切换，已补切为深色/浅色」，不再静默跳变；未启用定时、无时间戳、无切换或间隔超过约 50 小时均不提示；隐藏期间 30 秒定时仍不执行且不刷新时间戳。新增 fixes_3365 13/13 与 theme_missed_notice 事实，全量 267 脚本 4255 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/f4yIHcT8L8"
+  "version": "3.11.121",
+  "code": 307,
+  "notes": "订阅歌单同步分两种落点：syncSubToMyPl(p, mode) 新增 copy 模式，长按菜单拆成「同步到同名歌单」(merge，只并进新歌、不删已有) 与「同步为新副本」(copy，另建一份，重名经 uniqueMyPlName 自动加 (2)/(3)，原歌单完全不动)；提示区分「已同步 N 首到「X」」「已另存副本「X」(N 首)」「X 已经是最新的」，取不到歌单或写盘失败时不新建、不谎报成功。新增 fixes_3366 13/13 与 sub_sync_copy 事实，全量 268 脚本 4268 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/Uc4cVM6JBU"
 }
