@@ -1,6 +1,6 @@
 {
-  "version": "3.11.107",
-  "code": 293,
-  "notes": "搜索与下载 SSE 生命周期加固：搜索 runSearch 的 watchdog/result/source_done/source_error/done/onerror 全部校验当前 searchES === es，旧搜索迟到事件不再往新搜索里加歌、不改状态、不误清 searchES；下载 trackDownload 同一行只保留一条进度流与一个重连定时器，重连/重试/续传重复调用先清旧资源，done/error/paused 终端清理引用，迟到 onerror 不重复重连。新增 fixes_3353 回归，全量 255 脚本 4122 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/s9PajcaC61"
+  "version": "3.11.108",
+  "code": 294,
+  "notes": "听歌报告分享摘要补充最近 7 天每日听歌分钟：reportData 增加 daily（7 天窗口、含今天，分钟与页面条形图一致），reportShareText 在本周/本月/全部三个档位摘要的统计行后追加「最近 7 天每日听歌（分钟）」一行；全为 0 或旧对象未带 daily 时不追加，保持空报告简洁。新增 fixes_3354 回归并同步 fixes_3340 期望，全量 256 脚本 4134 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/iAjYUU1uZp"
 }
