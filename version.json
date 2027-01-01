@@ -1,6 +1,6 @@
 {
-  "version": "3.11.116",
-  "code": 302,
-  "notes": "可视化 rAF 随可见性真正停止/恢复：页面隐藏时 cancelAnimationFrame 取消当前帧并清空待执行帧，vizTick 内停止续排，隐藏期间 startVizLoop/vizTick 不排新帧不绘制；回前台由 visibilitychange 重新启动且只排一帧，重复启动不叠加循环；render 只负责清屏绘制不再自排 rAF。新增 fixes_3361 10/10 回归与 viz_hidden_cancel 事实，全量 263 脚本 4211 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/zGyJswFAFH"
+  "version": "3.11.117",
+  "code": 303,
+  "notes": "修复 FM「一直听」行多一个「不喜欢」按钮导致 .dv-row 网格出现隐式第 8 列、各宽度歌名与操作区挤压/溢出的问题：FM 分支在创建 banBtn 前给行加 dv-fmrow 类；基础/701–1100/≥1101 三档均设为 8 列，≤360px 隐藏时长后为 7 列并收紧封面 36、播放/下载 34、更多 28、ban 28 与 gap/padding，窄屏规则合并进原有单一 max-width:360px 媒体块避免覆盖冲突。新增 fixes_3362 6/6 与 fm_row_grid_cols 事实，全量 264 脚本 4217 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/qsedN1LQJW"
 }
