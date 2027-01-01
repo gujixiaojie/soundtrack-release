@@ -1,6 +1,6 @@
 {
-  "version": "3.11.123",
-  "code": 309,
-  "notes": "副本显示来源：新增 myPlSourceText(pl)，副本卡片 meta 下多一行「QQ音乐 · 甜度爆表」来源（.dv-pfav-src 单行省略，含浅色主题变体），卡片 tooltip 与长按「打开」项同步带来源；原订阅被退订后降级显示「· 来源已移除」并说明仅作记录，同 id 不同平台不误认，非副本歌单不显示来源行。新增 fixes_3368 15/15 与 copy_source_label 事实，全量 270 脚本 4297 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/9zef6UNssz"
+  "version": "3.11.124",
+  "code": 310,
+  "notes": "副本来源行可点：myPlSourceText 额外返回 sub{id,src,name}，命中订阅时卡片来源行带 dv-src-link（虚线下划线），点一下 stopPropagation 后 openPlaylist 直接跳回对应订阅歌单；长按菜单同步新增「打开来源订阅」。已退订时来源行不带链接样式、不可点、点按提示「原订阅已退订，无法打开」，同 id 跨平台仍不误认。新增 fixes_3369 14/14 与 copy_source_link 事实，全量 271 脚本 4311 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/xMWUCTslJB"
 }
