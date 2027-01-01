@@ -1,6 +1,6 @@
 {
-  "version": "3.11.140",
-  "code": 326,
-  "notes": "批量刷新/重试失败结束不再整表重绘：refreshAllCopyPls 与 retryFailedCopies 结束时不再调 renderMyPl()，只对涉及并成功替换的卡片逐张 updateMyPlCard(id)（批量刷新成功一份换一张；重试仍失败的卡保留并按最新 srcFail 重建显示「待重试」角标），未涉及的卡片节点、滚动位置与长按态不被打断。新增 fixes_3385 15/15 与 copy_batch_no_rerender 事实，全量 287 脚本 4537 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/zj6RA0ujae"
+  "version": "3.11.141",
+  "code": 327,
+  "notes": "刷新时不再换卡片节点：updateMyPlCard 先调 patchMyPlCard(node, pl) 原位改名字/meta/来源行/角标点击/tooltip，节点对象不变，长按菜单与按压态不被打断，闭包从节点上的 _pl/_srcText 取最新数据；原位置换后点卡片进最新歌单、点来源行打开订阅、长按菜单显示最新首数；结构对不上（缺子节点/来源行有无变化/无 querySelector）才回退整卡重建。新增 fixes_3386 15/15 与 copy_card_inplace_patch 事实，全量 288 脚本 4552 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/V4RGx4fe0U"
 }
