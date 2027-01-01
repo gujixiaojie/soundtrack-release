@@ -1,6 +1,6 @@
 {
-  "version": "3.11.111",
-  "code": 297,
-  "notes": "窄屏歌曲行隐藏时长列：≤360px 媒体查询下歌曲行（.dv-row:not(.dv-arow)）从 7 列收为 6 列，隐藏 .dv-dur，把宽度让给歌名；封面 40→36、播放/下载 36→34、更多按钮 30→28，间距 10→7，减少横向挤压；歌手行 .dv-arow 保持 4 列不变，>360px 与平板/桌面布局不变。新增 fixes_3356 8/8 回归与 narrow_hide_duration 事实，全量 258 脚本 4159 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/XSLHGawHyB"
+  "version": "3.11.112",
+  "code": 298,
+  "notes": "切后台/息屏暂停下载进度 SSE、回前台自动重连：visibilitychange 隐藏与 pagehide 时关闭活动下载进度流并清理重连计时器，条目标记挂起并提示「已切后台，回前台自动刷新进度…」，error/done 条目不动；后台期间 trackDownload 不再新建 EventSource；回前台与 pageshow 时仅恢复挂起且非终态条目、重新拉取最新进度并继续沿用单流单计时器。下载任务本身在后端继续，不影响下载。新增 fixes_3357 11/11 回归与 dl_sse_background_pause 事实，全量 259 脚本 4170 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/948fMZ8dvB"
 }
