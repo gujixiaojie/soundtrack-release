@@ -1,6 +1,6 @@
 {
   "version": "3.11.136",
   "code": 322,
-  "notes": "失败角标上的「5 分前」随时间自动走动：新增 copyFailTick / copyFailTimerSync，「我的」里存在失败副本时每 30 秒一跳，只就地改 .dv-stale 角标文字（textContent），不重绘整张列表；正在刷新的副本跳过、后台 document.hidden 时不动、全部成功或列表清空即 clearInterval，不重复开定时器；Node 测试环境用 unref 防止 #038 号定时器拖住进程退出。新增 fixes_3381 15/15 与 copy_fail_autotime 事实，全量 283 脚本 4482 项全 PASS。",
+  "notes": "失败角标上的「5 分前」随时间自动走动：新增 copyFailTick / copyFailTimerSync，「我的」里存在失败副本时每 30 秒一跳，只就地改 .dv-stale 角标文字（textContent），不重绘整张列表；正在刷新的副本跳过、后台 document.hidden 时不动、全部成功或列表清空即 clearInterval，不重复开定时器；Node 测试环境用 unref 防止这个定时器拖住进程退出。新增 fixes_3381 15/15 与 copy_fail_autotime 事实，全量 283 脚本 4482 项全 PASS。",
   "url": "https://aka.doubaocdn.com/s/vMWkOF5xWD"
 }
