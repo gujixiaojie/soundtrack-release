@@ -1,6 +1,6 @@
 {
-  "version": "3.11.133",
-  "code": 319,
-  "notes": "角标带上失败时间：新增 copyFailBadge(pl)，卡片角标从「待重试」变为「待重试 · 刚刚 / 5 分前 / 2 小时前 / 3 天前」，不用长按也能看出隔了多久；copyFailAgo 增加 short 参数（角标用「分前」省宽，tooltip 仍用完整「分钟前」）；旧布尔标记 srcFail:1 或缺 at 时仍退回纯「待重试」。新增 fixes_3378 16/16 与 copy_stale_ago 事实，全量 280 脚本 4440 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/2GMR7JzF76"
+  "version": "3.11.134",
+  "code": 320,
+  "notes": "点「待重试」角标改静默刷新：retryOneCopy 走 refreshCopyPl(id, {quiet:true})，结束后只弹一条结果提示——成功「已用订阅最新内容刷新「A (2)」」、失败「「B (2)」刷新没成功：订阅暂时取不到」（带 srcFail.reason），不再连弹「正在刷新…」+「已用订阅最新内容刷新…」两条；点前若该副本正在刷新先提示「这个副本正在刷新，稍等一下」不调接口；歌单已被删（找不到 id）静默放弃不弹误导提示；无名副本兜底叫「副本」。新增 fixes_3379 13/13 与 copy_tap_quiet 事实，全量 281 脚本 4453 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/BkVJGRgNG7"
 }
