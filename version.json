@@ -1,6 +1,6 @@
 {
-  "version": "3.11.130",
-  "code": 316,
-  "notes": "失败副本在卡片上直接看得出：副本卡片 meta 在 srcFail 时插入闪橙色「待重试」角标（排在「刷新中…」之前），卡片长按提示追加「上次用订阅刷新没成功，长按可重试」；重试成功或手动刷新成功后角标自动消失。新增 fixes_3375 14/14 与 copy_stale_badge 事实（含卡片渲染与长按菜单真实执行），全量 277 脚本 4392 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/6nlgQxTxZm"
+  "version": "3.11.131",
+  "code": 317,
+  "notes": "点「待重试」角标就地重刷：失败副本卡片上的橙色角标变成可点按钮（手型 + 虚线下划线 + 负 margin 抵消的 3px 热区），点它直接对该副本调 retryOneCopy → refreshCopyPl，沿用并发保护与 srcFail 标记；成功后内容替换、角标消失，仍失败则保留角标；点击会 stopPropagation 不会误触打开歌单。tooltip 改为「点「待重试」或长按可重试」。新增 fixes_3376 17/17 与 copy_stale_tap 事实（假 DOM 端到端：点角标→真实刷新→角标消失），全量 278 脚本 4409 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/pnzwGLYUZx"
 }
