@@ -1,6 +1,6 @@
 {
-  "version": "3.11.137",
-  "code": 323,
-  "notes": "卡片 tooltip 与角标时间同步：新增 myPlCardTitle(pl, srcText) 统一拼接卡片 title（来源提示 + 失败说明）；renderMyPl 改用它，30 秒定时器 copyFailTick 除改角标文字外也重拼 title，角标显示「待重试 · 5 分前」时悬浮提示同步为「（5 分钟前 · 原因）」，不再两处对不上；刷新中的副本仍整体跳过，旧数据 srcFail:1 退回旧句。新增 fixes_3382 16/16 与 copy_fail_tooltip_sync 事实，全量 284 脚本 4498 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/OMBPir8rKc"
+  "version": "3.11.138",
+  "code": 324,
+  "notes": "「刷新中…」角标加低频呼吸动画：新增 @keyframes dvBusyPulse（透明度 1→0.35→1），.dv-pfav-meta .dv-busy 追加 animation:dvBusyPulse 1.4s ease-in-out infinite；浅色主题只换颜色不加第二条动画；全局 prefers-reduced-motion 规则 *{animation:none!important} 自动兜底关掉；未新增任何 @media 块。新增 fixes_3383 10/10 与 copy_busy_pulse 事实，全量 285 脚本 4508 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/J9Y4p3rt2f"
 }
