@@ -1,6 +1,6 @@
 {
-  "version": "3.11.124",
-  "code": 310,
-  "notes": "副本来源行可点：myPlSourceText 额外返回 sub{id,src,name}，命中订阅时卡片来源行带 dv-src-link（虚线下划线），点一下 stopPropagation 后 openPlaylist 直接跳回对应订阅歌单；长按菜单同步新增「打开来源订阅」。已退订时来源行不带链接样式、不可点、点按提示「原订阅已退订，无法打开」，同 id 跨平台仍不误认。新增 fixes_3369 14/14 与 copy_source_link 事实，全量 271 脚本 4311 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/xMWUCTslJB"
+  "version": "3.11.125",
+  "code": 311,
+  "notes": "副本刷新防重复 + 批量刷新：新增 copyRefreshing 标记与 copyRefreshingOn()，同一副本刷新未完成时再点会被拦并提示「这个副本正在刷新，稍等一下」，卡片 meta 实时显示「· 刷新中…」，刷新结束必定释放标记；刷新主体拆为 refreshCopyPlBody(id,quiet)。新增 refreshAllCopyPls() 串行刷新全部副本，全部成功提示「已刷新全部 N 份副本」，有失败则「已刷新 X/N 份副本，其余保持原样」，无副本时引导先「同步为新副本」；长按菜单在副本多于 1 份时出现「刷新全部副本」。新增 fixes_3370 12/12 与 copy_refresh_batch 事实，全量 272 脚本 4323 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/xPgSpUer5E"
 }
