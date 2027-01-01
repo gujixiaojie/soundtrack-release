@@ -1,6 +1,6 @@
 {
-  "version": "3.11.115",
-  "code": 301,
-  "notes": "定时器随可见性节流：主题定时检查在页面隐藏时跳过、回前台立即补一次，前台仍 30 秒检查；FM 一直听补货定时器在前台照旧运行，切后台且没有音频在播放时跳过，若切后台仍在放歌（后台/锁屏播放）则继续补货不断粮。新增 fixes_3360 8/8 回归与 timer_visibility_gate 事实，全量 262 脚本 4201 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/VvChrA13Zt"
+  "version": "3.11.116",
+  "code": 302,
+  "notes": "可视化 rAF 随可见性真正停止/恢复：页面隐藏时 cancelAnimationFrame 取消当前帧并清空待执行帧，vizTick 内停止续排，隐藏期间 startVizLoop/vizTick 不排新帧不绘制；回前台由 visibilitychange 重新启动且只排一帧，重复启动不叠加循环；render 只负责清屏绘制不再自排 rAF。新增 fixes_3361 10/10 回归与 viz_hidden_cancel 事实，全量 263 脚本 4211 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/zGyJswFAFH"
 }
