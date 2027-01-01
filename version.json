@@ -1,6 +1,6 @@
 {
-  "version": "3.11.108",
-  "code": 294,
-  "notes": "听歌报告分享摘要补充最近 7 天每日听歌分钟：reportData 增加 daily（7 天窗口、含今天，分钟与页面条形图一致），reportShareText 在本周/本月/全部三个档位摘要的统计行后追加「最近 7 天每日听歌（分钟）」一行；全为 0 或旧对象未带 daily 时不追加，保持空报告简洁。新增 fixes_3354 回归并同步 fixes_3340 期望，全量 256 脚本 4134 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/iAjYUU1uZp"
+  "version": "3.11.109",
+  "code": 295,
+  "notes": "播放队列上限偏好：队列抽屉新增「上限」按钮，在 50 / 100 / 200 首之间切换（默认 200，存 st_queue_limit 并随备份导出/恢复）；满员时加入队列/下一首播放拒绝新歌并提示，调低上限需二次确认，按「正在播放→手动下一首→手动队尾→其余靠前」裁剪并保持原顺序；保存/恢复/重建队列/歌手流式补队都遵守上限。新增 fixes_3355 回归与 queue_limit_pref 事实，全量 257 脚本 4150 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/QaqsxU58n3"
 }
