@@ -1,6 +1,6 @@
 {
-  "version": "3.11.127",
-  "code": 313,
-  "notes": "批量刷新进度改固定条：新增 copyProgressText/copyProgShow/copyProgSet/copyProgDone，在「我的」顶部（自建歌单行之前）插入 .dv-copy-prog 进度条，实时显示「3/8 · 周杰伦精选 (2) · 成功 2 · 失败 1」，成功/失败计数随进度累计；结束时条内改为汇总并在 2.5 秒后自动收起；批量过程不再逐条刷 toast，只保留最后一条汇总，progress 数组仍返回供诊断。样式含单行省略与浅色主题。新增 fixes_3372 15/15 与 copy_progress_bar 事实，全量 274 脚本 4349 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/apW06HJ48u"
+  "version": "3.11.128",
+  "code": 314,
+  "notes": "批量刷新失败可追查：刷新全部副本时把失败的副本（歌单名+srcId）收集到 lastCopyFailures，汇总提示改为「已刷新 X/N 份副本，失败：A (2)、B (2)，长按可重试」；长按「我的」任意自建歌单出现「重试失败的 N 份副本」菜单，只重刷失败的那几份，全部补上后提示「失败的 N 份已全部补上」并清空清单，仍有失败保留并点名；已成功的副本不会被重试二次覆盖。新增 fixes_3373 14/14 与 copy_retry_failed 事实，全量 275 脚本 4363 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/KWTxL1g1xt"
 }
