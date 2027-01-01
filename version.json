@@ -1,6 +1,6 @@
 {
-  "version": "3.11.139",
-  "code": 325,
-  "notes": "刷新只换一张卡片，不再整表重绘：单卡构建拆成 buildMyPlCard(pl)，renderMyPl 整表循环调用它；新增 updateMyPlCard(id) 按 myPlList 下标用 replaceChild 只替换对应那张卡（无 replaceChild 的假 DOM 退回数组下标赋值，节点缺位退回整表重绘）；refreshCopyPl 开始与 finally、以及 refreshCopyPlBody 成功路径都不再调 renderMyPl，其它卡片节点、滚动位置与长按态不被打断。新增 fixes_3384 14/14 与 copy_single_card_update 事实，全量 286 脚本 4522 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/4rGPxGpuSK"
+  "version": "3.11.140",
+  "code": 326,
+  "notes": "批量刷新/重试失败结束不再整表重绘：refreshAllCopyPls 与 retryFailedCopies 结束时不再调 renderMyPl()，只对涉及并成功替换的卡片逐张 updateMyPlCard(id)（批量刷新成功一份换一张；重试仍失败的卡保留并按最新 srcFail 重建显示「待重试」角标），未涉及的卡片节点、滚动位置与长按态不被打断。新增 fixes_3385 15/15 与 copy_batch_no_rerender 事实，全量 287 脚本 4537 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/zj6RA0ujae"
 }
