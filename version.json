@@ -1,6 +1,6 @@
 {
-  "version": "3.11.114",
-  "code": 300,
-  "notes": "听歌报告分享摘要新增「附带最近 7 天」开关：报告弹层新增全宽开关按钮（默认开，显示开/关与 aria-pressed），持久化到 st_report_daily，关闭后分享摘要不再输出最近 7 天每日听歌行但保留统计与最常听歌曲/歌手，开启恢复；写入失败保持实际状态并提示；备份键与恢复校验支持 st_report_daily 仅接受 0/1。新增 fixes_3359 12/12 回归与 report_share_daily_toggle 事实，全量 261 脚本 4193 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/LRax2HiXNB"
+  "version": "3.11.115",
+  "code": 301,
+  "notes": "定时器随可见性节流：主题定时检查在页面隐藏时跳过、回前台立即补一次，前台仍 30 秒检查；FM 一直听补货定时器在前台照旧运行，切后台且没有音频在播放时跳过，若切后台仍在放歌（后台/锁屏播放）则继续补货不断粮。新增 fixes_3360 8/8 回归与 timer_visibility_gate 事实，全量 262 脚本 4201 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/VvChrA13Zt"
 }
