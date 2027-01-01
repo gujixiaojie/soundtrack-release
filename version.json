@@ -1,6 +1,6 @@
 {
-  "version": "3.11.134",
-  "code": 320,
-  "notes": "点「待重试」角标改静默刷新：retryOneCopy 走 refreshCopyPl(id, {quiet:true})，结束后只弹一条结果提示——成功「已用订阅最新内容刷新「A (2)」」、失败「「B (2)」刷新没成功：订阅暂时取不到」（带 srcFail.reason），不再连弹「正在刷新…」+「已用订阅最新内容刷新…」两条；点前若该副本正在刷新先提示「这个副本正在刷新，稍等一下」不调接口；歌单已被删（找不到 id）静默放弃不弹误导提示；无名副本兜底叫「副本」。新增 fixes_3379 13/13 与 copy_tap_quiet 事实，全量 281 脚本 4453 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/BkVJGRgNG7"
+  "version": "3.11.135",
+  "code": 321,
+  "notes": "刷新中角标让位给「刷新中…」：副本卡片 meta 改为三元——正在刷新时显示蓝色「刷新中…」（.dv-busy），不再叠橙色「待重试 · 5 分前」；刷新结束失败则恢复「待重试 · 刚刚/5 分前」，成功则角标消失。新增深/浅色 .dv-busy 样式、fixes_3380 14/14 与 copy_busy_badge 事实，全量 282 脚本 4467 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/PbV9CahV4m"
 }
