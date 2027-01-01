@@ -1,6 +1,6 @@
 {
-  "version": "3.11.138",
-  "code": 324,
-  "notes": "「刷新中…」角标加低频呼吸动画：新增 @keyframes dvBusyPulse（透明度 1→0.35→1），.dv-pfav-meta .dv-busy 追加 animation:dvBusyPulse 1.4s ease-in-out infinite；浅色主题只换颜色不加第二条动画；全局 prefers-reduced-motion 规则 *{animation:none!important} 自动兜底关掉；未新增任何 @media 块。新增 fixes_3383 10/10 与 copy_busy_pulse 事实，全量 285 脚本 4508 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/J9Y4p3rt2f"
+  "version": "3.11.139",
+  "code": 325,
+  "notes": "刷新只换一张卡片，不再整表重绘：单卡构建拆成 buildMyPlCard(pl)，renderMyPl 整表循环调用它；新增 updateMyPlCard(id) 按 myPlList 下标用 replaceChild 只替换对应那张卡（无 replaceChild 的假 DOM 退回数组下标赋值，节点缺位退回整表重绘）；refreshCopyPl 开始与 finally、以及 refreshCopyPlBody 成功路径都不再调 renderMyPl，其它卡片节点、滚动位置与长按态不被打断。新增 fixes_3384 14/14 与 copy_single_card_update 事实，全量 286 脚本 4522 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/4rGPxGpuSK"
 }
