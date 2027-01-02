@@ -1,6 +1,6 @@
 {
-  "version": "3.11.151",
-  "code": 337,
-  "notes": "订阅同步等待网络期间取消订阅的保护：syncSubToMyPl 在等待歌单接口返回后、写自建歌单之前复查 plSubHas，订阅已被取消则提示「这个订阅已经取消了，同步已中止」、刷新订阅区、返回 false，不再新建同名歌单/副本也不再合并曲目。新增 fixes_3396 7/7 与 sub_sync_cancel_guard 事实，全量 298 脚本 4725 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/nUbkyOMeEV"
+  "version": "3.11.152",
+  "code": 338,
+  "notes": "单曲换源重试搜索中的行内状态与失败还原：dlRetryOther 发起请求前记录原进度文案（失败原因）并把行内进度改为「正在换源搜索…」，按钮保持禁用「换源中…」；接口失败、搜索超时（25 秒 AbortError）或网络异常时还原为原失败文案并恢复「换源重试」按钮，成功后仍重置为「换源中…」继续跟踪新下载。新增 fixes_3397 9/9 与 single_alt_search_status 事实，全量 299 脚本 4734 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/pMwbZYG3ub"
 }
