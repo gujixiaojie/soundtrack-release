@@ -1,6 +1,6 @@
 {
-  "version": "3.11.150",
-  "code": 336,
-  "notes": "收藏/订阅长按菜单陈旧操作竞态修复：歌单广场/我的收藏长按菜单记录打开时收藏态，点击时若收藏状态已被改动则提示「这个歌单已经取消收藏了/已经收藏过了」并放弃，避免把刚取消的又收藏回来或把已收藏的取消掉（plFavToggle 新增 expectBefore 可选参数，旧调用保持原行为）；订阅卡片取消订阅时若订阅已不在则提示「这个订阅已经取消了」且不再写存储假报成功，已取消的订阅点击「同步到同名歌单/同步为新副本」先提示无法同步并中止。新增 fixes_3395 9/9 与 fav_sub_deleted_guard 事实，全量 297 脚本 4718 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/b9lVk7g24S"
+  "version": "3.11.151",
+  "code": 337,
+  "notes": "订阅同步等待网络期间取消订阅的保护：syncSubToMyPl 在等待歌单接口返回后、写自建歌单之前复查 plSubHas，订阅已被取消则提示「这个订阅已经取消了，同步已中止」、刷新订阅区、返回 false，不再新建同名歌单/副本也不再合并曲目。新增 fixes_3396 7/7 与 sub_sync_cancel_guard 事实，全量 298 脚本 4725 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/nUbkyOMeEV"
 }
