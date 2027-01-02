@@ -1,6 +1,6 @@
 {
-  "version": "3.11.143",
-  "code": 329,
-  "notes": "整曲/下载流缓存键加入「音源 + 大小」隔离（借鉴 LenoMusic 试听缓存隔离）：_stream_cache_key 由 歌名|歌手|时长|扩展名 扩为 歌名|歌手|时长|音源|大小(字节)|扩展名，不同音源或同源不同音质（大小不同）的同名同时长音频不再互相命中缓存；source/大小缺省归一化为空串/0，无歌名仍不缓存；升级后旧缓存文件不再命中，可到设置页清空一次。新增 fixes_3388 19/19 与 stream_cache_key_isolation 事实，全量 290 脚本 4584 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/jjfjIiRiwy"
+  "version": "3.11.144",
+  "code": 330,
+  "notes": "下载失败原因分类 + 一键「换源重试」：403/404/410 等 4xx 归「下载链接已失效」、429/5xx 归「音源服务异常」、超时/断网/空文件分别提示，失败条在「重试」左侧新增「换源重试」，后端拿歌名+歌手到其他音源重新解析（排除已试过的源、最多等 12 秒）并起新下载，连续换源自动累计排除链；下载记录新增 title/artist/src/reason/exclude 字段。新增 fixes_3389 43/43 与 dl_retry_other 事实，全量 291 脚本 4627 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/Id8gP1CsXp"
 }
