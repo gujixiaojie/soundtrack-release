@@ -1,6 +1,6 @@
 {
-  "version": "3.11.155",
-  "code": 341,
-  "notes": "短时长试听提示阈值前后端统一且可一键关闭：后端 /api/version 新增 preview_max_sec（取自 PREVIEW_MAX_SEC，默认 10.0，可用 SOUNDTRACK_PREVIEW_MAX_SEC 调整，设 0 即服务端停用）；发现页 loadVersion 读取该字段同步 SHORT_TRACK_SEC；“空间与排错”新增“试听提示：开/关”按钮（st_short_tip，已入 BACKUP_KEYS，恢复校验只认 0/1），关闭后短曲行不再显示弱提示，服务端阈值 0 时按钮显示“试听提示：已停用”。新增 fixes_3401 18/18 与 short_tip_config 事实，全量 302 脚本 4769 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/39jMINii7N"
+  "version": "3.11.156",
+  "code": 342,
+  "notes": "整单下载失败条目单条换源重试：新增 POST /api/download/batch/<id>/items/<idx>/retry，仅接受 status=error 的条目，重置为 pending 并清空旧 download_id/resume/进度，保留已试源 exclude 链与 alt_tries（有 exclude 时清掉旧 token 强制换源）；运行中/已完成批次重新拉起控制器与预解析，暂停批次保持 paused 等用户点继续；非失败/已取消/未知/越界均明确报错不改状态。前端批量队列仅 error 行新增「换源重试」按钮（.dl-bi-retry，28px 命中区+浅色主题覆盖），点击后 POST 单条并刷新快照，暂停提示「点继续后开始」，接口失败/网络异常提示并恢复按钮，busy 去重防连点。新增 fixes_3402 22/22 与 batch_item_retry 事实，全量 303 脚本 4791 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/WdphHrhFT6"
 }
