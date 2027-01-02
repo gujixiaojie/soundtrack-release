@@ -1,6 +1,6 @@
 {
-  "version": "3.11.148",
-  "code": 334,
-  "notes": "批量换源搜索进度与暂停取消保护：换源搜索前条目先标 resolving 并显示「正在换源搜索（第 N 次）…」，面板提示行同步显示「正在换源搜索…」，不再像卡住；搜索预算改由 ALT_SEARCH_BUDGET 控制（SOUNDTRACK_ALT_SEARCH_BUDGET，默认 12 秒、下限 3 秒）；修复搜索期间点暂停/取消后新起的换源下载仍继续跑的漏洞——搜索返回后检测到暂停/取消会立即暂停新下载，条目分别落 paused/canceled。新增 fixes_3393 16/16 与 batch_alt_search_status 事实，全量 295 脚本 4699 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/EGO0qsTiMe"
+  "version": "3.11.149",
+  "code": 335,
+  "notes": "自建歌单长按菜单删除竞态修复：新增 myPlAlive，打开/刷新/重命名/删除 4 个菜单动作执行前复查歌单是否还在，被删时明确提示「歌单「X」已被删除，无法打开/刷新/重命名/删除」；重命名弹层打开期间歌单被删时确认不再假成功，提示后关闭弹层且不写回；副本刷新等待网络期间歌单被删时不再用旧列表写回复活已删歌单，改名后刷新也保留新名字。新增 fixes_3394 10/10 与 mypl_deleted_guard 事实，全量 296 脚本 4709 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/pMuSZ9WpPh"
 }
