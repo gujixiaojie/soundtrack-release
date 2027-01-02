@@ -1,6 +1,6 @@
 {
-  "version": "3.11.145",
-  "code": 331,
-  "notes": "整单下载失败自动换源重试：批量条目下载失败且带分类原因时，本轮最多自动换源 2 次（BATCH_ALT_MAX，可配 SOUNDTRACK_BATCH_ALT_MAX），按已试源链排除刚失败的源（批内搜索支持 exclude 与 ||x= 独立缓存键，网易云已排除时不再 sid 直解），成功条目显示「已换源 N 次」、失败条目保留分类原因并附「（已换源 N 次）」；排除链与换源次数随批次落盘，点「重试失败」时带排除链的条目清旧 token 强制从下一个未试源找。新增 fixes_3390 25/25 与 batch_alt_source 事实，全量 292 脚本 4652 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/YRevJVomeO"
+  "version": "3.11.146",
+  "code": 332,
+  "notes": "酷我短时长试听检测：酷我下载完成后用 mutagen 读实际音频时长，短于阈值（PREVIEW_MAX_SEC，默认 10 秒，可配 SOUNDTRACK_PREVIEW_MAX_SEC，设 0 关闭）则判为试听片段——标 reason=preview，提示「音源只返回了约 N 秒试听片段，可点「换源重试」找完整版」，不落成品并清理 .part；单曲「换源重试」与批量自动换源直接复用该 reason，排除酷我后自动换到下一音源。新增 fixes_3391 18/18 与 preview_clip_guard 事实，全量 293 脚本 4670 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/peOWc3lyFR"
 }
