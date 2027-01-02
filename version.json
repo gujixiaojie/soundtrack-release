@@ -1,6 +1,6 @@
 {
-  "version": "3.11.154",
-  "code": 340,
-  "notes": "订阅副本来源行点击热区扩大：可点的 .dv-pfav-src.dv-src-link 增加上下内边距 padding:6px 0 4px，并用负 margin:-5px 0 -3px 抵消，点击命中高度由约 14px 提升到约 24px，卡片单行净增仅 2px 不挤压相邻卡片；补充按下态 :active 橙色反馈，非链接的来源已移除行保持原样。新增 fixes_3400 8/8 与 source_row_tap 事实，全量 301 脚本 4751 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/8VrIFhMavQ"
+  "version": "3.11.155",
+  "code": 341,
+  "notes": "短时长试听提示阈值前后端统一且可一键关闭：后端 /api/version 新增 preview_max_sec（取自 PREVIEW_MAX_SEC，默认 10.0，可用 SOUNDTRACK_PREVIEW_MAX_SEC 调整，设 0 即服务端停用）；发现页 loadVersion 读取该字段同步 SHORT_TRACK_SEC；“空间与排错”新增“试听提示：开/关”按钮（st_short_tip，已入 BACKUP_KEYS，恢复校验只认 0/1），关闭后短曲行不再显示弱提示，服务端阈值 0 时按钮显示“试听提示：已停用”。新增 fixes_3401 18/18 与 short_tip_config 事实，全量 302 脚本 4769 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/39jMINii7N"
 }
