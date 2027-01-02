@@ -1,6 +1,6 @@
 {
-  "version": "3.11.152",
-  "code": 338,
-  "notes": "单曲换源重试搜索中的行内状态与失败还原：dlRetryOther 发起请求前记录原进度文案（失败原因）并把行内进度改为「正在换源搜索…」，按钮保持禁用「换源中…」；接口失败、搜索超时（25 秒 AbortError）或网络异常时还原为原失败文案并恢复「换源重试」按钮，成功后仍重置为「换源中…」继续跟踪新下载。新增 fixes_3397 9/9 与 single_alt_search_status 事实，全量 299 脚本 4734 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/pMwbZYG3ub"
+  "version": "3.11.153",
+  "code": 339,
+  "notes": "短时长曲目疑似试听弱提示：歌曲行新增时长解析（支持数字秒、mm:ss、hh:mm:ss），当曲目元数据时长不足 10 秒（与后端 PREVIEW_MAX_SEC 默认一致）时，在歌手名下方显示橙色小字「仅 N 秒 · 可能只有试听片段」并附完整说明 title，提醒提前换源或谨慎下载；时长 >=10 秒、0、空、非法或未知时不显示，不改动行结构。新增 fixes_3398 9/9 与 short_track_hint 事实，全量 300 脚本 4743 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/KK4GTrPGlQ"
 }
