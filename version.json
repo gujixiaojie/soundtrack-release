@@ -1,6 +1,6 @@
 {
-  "version": "3.11.142",
-  "code": 328,
-  "notes": "批量刷新/重试失败进度条加「停止」：进度条改为「文案 + 停止按钮」（flex 布局，浅色主题配套），点击置 copyProgCancel 并变「正在停止…」禁用；当前一份刷完后循环在下一份开始前跳出，剩余份不再请求；toast 与进度条汇总「已停止：已刷新 x/y 份，剩余 z 份未刷新 / 已停止：已补上 x 份，剩余 z 份未重试」；再开一轮自动重置标志。新增 fixes_3387 13/13 与 copy_batch_cancel 事实，全量 289 脚本 4565 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/DYsqHJ6Hhm"
+  "version": "3.11.143",
+  "code": 329,
+  "notes": "整曲/下载流缓存键加入「音源 + 大小」隔离（借鉴 LenoMusic 试听缓存隔离）：_stream_cache_key 由 歌名|歌手|时长|扩展名 扩为 歌名|歌手|时长|音源|大小(字节)|扩展名，不同音源或同源不同音质（大小不同）的同名同时长音频不再互相命中缓存；source/大小缺省归一化为空串/0，无歌名仍不缓存；升级后旧缓存文件不再命中，可到设置页清空一次。新增 fixes_3388 19/19 与 stream_cache_key_isolation 事实，全量 290 脚本 4584 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/jjfjIiRiwy"
 }
