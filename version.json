@@ -1,6 +1,6 @@
 {
-  "version": "3.11.147",
-  "code": 333,
-  "notes": "试听片段检测扩展到全部音乐源：新增 _preview_check_source / _is_preview_clip，QQ、网易云、咪咕、波点、酷狗、汽水、千千、B站及聚合源下载完成时均按实际音频时长检测（<PREVIEW_MAX_SEC 默认 10 秒判 preview，不落成品并清 .part），喜马拉雅/蜻蜓/荔枝/懒人听书等 book 分组有声书源不检测；提示文案仍为「音源只返回了约 N 秒试听片段，可点「换源重试」找完整版」，单曲换源与批量自动换源自动排除当前失败源。新增 fixes_3392 13/13，全量 294 脚本 4683 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/vHqVdPnBoF"
+  "version": "3.11.148",
+  "code": 334,
+  "notes": "批量换源搜索进度与暂停取消保护：换源搜索前条目先标 resolving 并显示「正在换源搜索（第 N 次）…」，面板提示行同步显示「正在换源搜索…」，不再像卡住；搜索预算改由 ALT_SEARCH_BUDGET 控制（SOUNDTRACK_ALT_SEARCH_BUDGET，默认 12 秒、下限 3 秒）；修复搜索期间点暂停/取消后新起的换源下载仍继续跑的漏洞——搜索返回后检测到暂停/取消会立即暂停新下载，条目分别落 paused/canceled。新增 fixes_3393 16/16 与 batch_alt_search_status 事实，全量 295 脚本 4699 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/EGO0qsTiMe"
 }
