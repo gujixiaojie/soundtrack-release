@@ -1,6 +1,6 @@
 {
-  "version": "3.11.146",
-  "code": 332,
-  "notes": "酷我短时长试听检测：酷我下载完成后用 mutagen 读实际音频时长，短于阈值（PREVIEW_MAX_SEC，默认 10 秒，可配 SOUNDTRACK_PREVIEW_MAX_SEC，设 0 关闭）则判为试听片段——标 reason=preview，提示「音源只返回了约 N 秒试听片段，可点「换源重试」找完整版」，不落成品并清理 .part；单曲「换源重试」与批量自动换源直接复用该 reason，排除酷我后自动换到下一音源。新增 fixes_3391 18/18 与 preview_clip_guard 事实，全量 293 脚本 4670 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/peOWc3lyFR"
+  "version": "3.11.147",
+  "code": 333,
+  "notes": "试听片段检测扩展到全部音乐源：新增 _preview_check_source / _is_preview_clip，QQ、网易云、咪咕、波点、酷狗、汽水、千千、B站及聚合源下载完成时均按实际音频时长检测（<PREVIEW_MAX_SEC 默认 10 秒判 preview，不落成品并清 .part），喜马拉雅/蜻蜓/荔枝/懒人听书等 book 分组有声书源不检测；提示文案仍为「音源只返回了约 N 秒试听片段，可点「换源重试」找完整版」，单曲换源与批量自动换源自动排除当前失败源。新增 fixes_3392 13/13，全量 294 脚本 4683 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/vHqVdPnBoF"
 }
