@@ -1,6 +1,6 @@
 {
-  "version": "3.11.156",
-  "code": 342,
-  "notes": "整单下载失败条目单条换源重试：新增 POST /api/download/batch/<id>/items/<idx>/retry，仅接受 status=error 的条目，重置为 pending 并清空旧 download_id/resume/进度，保留已试源 exclude 链与 alt_tries（有 exclude 时清掉旧 token 强制换源）；运行中/已完成批次重新拉起控制器与预解析，暂停批次保持 paused 等用户点继续；非失败/已取消/未知/越界均明确报错不改状态。前端批量队列仅 error 行新增「换源重试」按钮（.dl-bi-retry，28px 命中区+浅色主题覆盖），点击后 POST 单条并刷新快照，暂停提示「点继续后开始」，接口失败/网络异常提示并恢复按钮，busy 去重防连点。新增 fixes_3402 22/22 与 batch_item_retry 事实，全量 303 脚本 4791 项全 PASS。",
-  "url": "https://aka.doubaocdn.com/s/WdphHrhFT6"
+  "version": "3.11.157",
+  "code": 343,
+  "notes": "订阅副本来源行热区再扩到约 32px 并保护重试角标：可点来源行 .dv-pfav-src.dv-src-link 的 padding 由 6/4 扩到 10/8，并用负 margin:-9px 0 -7px 抵消，命中高度由约 24.2px 提升到约 32.2px，卡片单行净增仍为 2px；来源行上扩 9px 与 meta 行重叠，给 meta 里的 .dv-stale 重试角标加 position:relative;z-index:2，保证重叠区点击仍归角标（同时修掉原有上扩 5px 时可能盖住角标下半部的隐患）；基础 .dv-pfav-src、非链接行、:active 与浅色主题规则保持不变。新增 fixes_3403 11/11 与 source_row_tap_v2 事实，同步更新 fixes_3400 与 source_row_tap 事实，全量 304 脚本 4802 项全 PASS。",
+  "url": "https://aka.doubaocdn.com/s/vjvOjnSwI9"
 }
